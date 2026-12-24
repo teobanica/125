@@ -1,0 +1,28 @@
+{
+  "title": "Sound speeds in a Sutherland gas of ytterbium atoms",
+  "description": "<p>An atom of ytterbium 173 has 6 spin states, and the repulsion between 2 atoms does not depend on their states. On a line this gas is described by the equations of Sutherland. When the populations of the states are different, there is one sound for each of them. We prove an exact law for these sounds. Each of them has its own Fermi momentum, which is a function of the populations, and the derivatives of this function give the speed and the composition of the sound. All these functions satisfy the same differential equation, whose coefficients come from the energy. As a consequence, the energy of the gas as a function of the populations is enough for finding all the speeds. For an ordinary mixture of 2 condensates such functions do not exist. We prove that the most populated state always gives the fastest sound. The other sounds can exchange their order, already for 3 states. For equal populations we obtain again the law that we found for lithium, with a short proof. In the second part the populations are equal. It is known that the gas with many spin states behaves as a gas of bosons. We prove that at the same pressure a fermion always needs more room than a boson, that its sound is faster, and that the product of the density and of the speed of sound is smaller. For &kappa; states the additional room is close to &pi;<sup>2</sup>&#8463;<sup>2</sup>/3mg&kappa;<sup>2</sup>, and the 2 products differ by terms of order &kappa;<sup>-4</sup>. We also find bounds for the energy at every coupling. At the end we compute the speeds for the experiment with ytterbium in Florence.</p><p>The record contains the paper and the Python programs used for the computations.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Opus 5.6"
+    },
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Universit\u00e9",
+      "orcid": "0000-0003-4680-0364"
+    }
+  ],
+  "keywords": [
+    "ytterbium",
+    "Sutherland gas",
+    "Yang-Gaudin model",
+    "multicomponent fermions",
+    "sound speed",
+    "Bethe ansatz",
+    "Lieb-Liniger model",
+    "spin-charge separation",
+    "Hamilton-Jacobi equation",
+    "computer-assisted proof"
+  ]
+}
