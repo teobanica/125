@@ -1,0 +1,5 @@
+2 states, n=1, M_2=0.1: speeds from the energy [5.65700557 0.62089684] from the edges [5.65700557 0.62089684] difference 2.8e-09
+2 states, n=1, M_2=0.25: speeds from the energy [4.72535779 1.54616977] from the edges [4.72535779 1.54616978] difference 1.0e-08
+2 states, n=0.9, M_2=0.2: speeds from the energy [4.40942535 1.23405361] from the edges [4.40942535 1.23405363] difference 1.6e-08
+3 states, n=1, M_2=0.3, M_3=0.03: speeds from the energy [4.41791636 1.67431922 0.16943915] from the edges [4.41791615 1.67431956 0.16943852] difference 6.3e-07
+3 states, n=1, M_2=0.28, M_3=0.06: speeds from the energy [4.539454   1.38753688 0.33015026] from the edges [4.53945402 1.38753684 0.33015031] difference 4.7e-08

@@ -1,0 +1,19 @@
+K=2 Q=0.3 n=0.1089 v_c=0.534318 v_s=0.157596: v_c^2-v_s^2=0.26065860, right hand side 0.26065860
+K=2 Q=1 n=0.4446 v_c=1.680860 v_s=1.117764: v_c^2-v_s^2=1.57589556, right hand side 1.57589556
+K=2 Q=3 n=1.5963 v_c=5.323435 v_s=4.707094: v_c^2-v_s^2=6.18223065, right hand side 6.18223065
+K=3 Q=0.3 n=0.1127 v_c=0.517182 v_s=0.104739: v_c^2-v_s^2=0.25650705, right hand side 0.25650705
+K=3 Q=1 n=0.5008 v_c=1.542639 v_s=0.812447: v_c^2-v_s^2=1.71966476, right hand side 1.71966476
+K=3 Q=3 n=2.0402 v_c=4.867015 v_s=3.978711: v_c^2-v_s^2=7.85769995, right hand side 7.85769995
+K=6 Q=0.3 n=0.1155 v_c=0.505037 v_s=0.052108: v_c^2-v_s^2=0.25234710, right hand side 0.25234710
+K=6 Q=1 n=0.5541 v_c=1.414483 v_s=0.431218: v_c^2-v_s^2=1.81481427, right hand side 1.81481427
+K=6 Q=3 n=2.7375 v_c=4.152301 v_s=2.619744: v_c^2-v_s^2=10.37854645, right hand side 10.37854645
+2 states, n=1: v_c=3.44456 v_s=2.84042; limits of the derivatives of Q_2: -0.3183 and 1.7385
+  p_1-p_2=0.1: Q_2=1.856, derivative with respect to log(p_1-p_2) -0.3833, with respect to n 1.7323, speeds 3.57365 2.69797
+  p_1-p_2=0.01: Q_2=2.623, derivative with respect to log(p_1-p_2) -0.3183, with respect to n 1.7338, speeds 3.44612 2.83114
+  p_1-p_2=0.001: Q_2=3.355, derivative with respect to log(p_1-p_2) -0.3178, with respect to n 1.7355, speeds 3.44457 2.83548
+  p_1-p_2=0.0001: Q_2=4.086, derivative with respect to log(p_1-p_2) -0.3179, with respect to n 1.7364, speeds 3.44456 2.83699
+  p_1-p_2=1e-05: Q_2=4.819, derivative with respect to log(p_1-p_2) -0.3180, with respect to n 1.7370, speeds 3.44456 2.83790
+gamma=0.2: (v_j-2 pi p_j)/c^2 times p=n p_j: [ 0.0797  0.025  -0.1914] xi_j(Q_j) [1.0563 1.0013 0.8412] shares [0.5584 0.3009 0.1406]
+gamma=0.1: (v_j-2 pi p_j)/c^2 times p=n p_j: [ 0.0745  0.0282 -0.2034] xi_j(Q_j) [1.0285 1.0047 0.9176] shares [0.529  0.3029 0.1681]
+gamma=0.05: (v_j-2 pi p_j)/c^2 times p=n p_j: [ 0.0715  0.0292 -0.2093] xi_j(Q_j) [1.0143 1.0034 0.9581] shares [0.5144 0.302  0.1835]
+gamma=0.025: (v_j-2 pi p_j)/c^2 times p=n p_j: [ 0.0699  0.0293 -0.2123] xi_j(Q_j) [1.0072 1.002  0.9789] shares [0.5072 0.3012 0.1916]

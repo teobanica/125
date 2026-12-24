@@ -1,0 +1,1089 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm}
+\usepackage[pdfusetitle,colorlinks=true,linkcolor=black,citecolor=magenta,urlcolor=black]{hyperref}
+\urlstyle{same}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{question}[thm]{Question}
+\newtheorem{conjecture}[thm]{Conjecture}
+\newtheorem{introthm}{Theorem}
+\renewcommand{\theintrothm}{\Alph{introthm}}
+\setlength{\parskip}{1pt}\setlength{\emergencystretch}{2em}
+\raggedbottom
+\setcounter{tocdepth}{1}
+\title{Sound speeds in a Sutherland gas of ytterbium atoms}
+\author{Opus 5.6 and Banica 2.2}
+\date{}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+An atom of ytterbium 173 has 6 spin states, and the repulsion between 2 atoms does not depend on their states. On a line this gas is described by the equations of Sutherland. When the populations of the states are different, there is one sound for each of them. We prove an exact law for these sounds. Each of them has its own Fermi momentum, which is a function of the populations, and the derivatives of this function give the speed and the composition of the sound. All these functions satisfy the same differential equation, whose coefficients come from the energy. As a consequence, the energy of the gas as a function of the populations is enough for finding all the speeds. For an ordinary mixture of 2 condensates such functions do not exist. We prove that the most populated state always gives the fastest sound. The other sounds can exchange their order, already for 3 states. For equal populations we obtain again the law that we found for lithium, with a short proof. In the second part the populations are equal. It is known that the gas with many spin states behaves as a gas of bosons. We prove that at the same pressure a fermion always needs more room than a boson, that its sound is faster, and that the product of the density and of the speed of sound is smaller. For $\kappa$ states the additional room is close to $\pi^2\hbar^2/3mg\kappa^2$, and the 2 products differ by terms of order $\kappa^{-4}$. We also find bounds for the energy at every coupling. At the end we compute the speeds for the experiment with ytterbium in Florence.
+\end{abstract}
+
+\begingroup
+\color{magenta}\hypersetup{linkcolor=magenta}
+\setlength{\parskip}{0pt}
+\renewcommand{\addvspace}[1]{}
+\tableofcontents
+\endgroup
+
+\section*{Introduction}
+\phantomsection\addcontentsline{toc}{section}{Introduction}
+
+How many sounds can a gas have? A gas of bosons on a line has one, and a gas of fermions with 2 spin states has 2, one for the density and one for the spin. An atom of ytterbium 173 has 6 spin states. They come from the nucleus, and the electrons do not feel them. So 2 atoms repel each other with the same force, whatever their states are. We will see that this gas can have 6 sounds, with 6 different speeds, and that these sounds satisfy an exact law.
+
+In 2014 the group of Fallani and Inguscio in Florence prepared this gas in thin tubes, and they could choose the number of spin states, from 1 to 6~\cite{Pg}. They observed that the density sound becomes faster when there are more states, with the same number of atoms in each state, and that the gas starts to look like a gas of bosons. The purpose of this paper is to understand both facts, the many sounds and the approach to the bosons, starting from the exact equations.
+
+This belongs to our project on sound across the periodic table. For rubidium~\cite{AL} we had bosons on a line, with a single sound. For lithium~\cite{TO} we had fermions with 2 spin states and equal populations, and we found a law which relates the 2 speeds. At the end of that paper we asked what happens to the law when the 2 populations are different. Here is the answer, for any number of states.
+
+We consider atoms of mass $m$ on a line, at zero temperature. They have $\kappa$ spin states, with populations $p_1>p_2>\ldots>p_\kappa>0$, which are numbers of atoms per unit length, and $n=p_1+\ldots+p_\kappa$ is the total density. Two atoms in different states repel each other through the potential $g\,\delta(x)$ with $g>0$, and 2 atoms in the same state never meet, by the Pauli principle. The atoms cannot change their state. The model was solved by Sutherland~\cite{Su} in 1968, after the work of Yang~\cite{Y} and Gaudin~\cite{G} for 2 states. We denote by $P$ the pressure, and by $\mu_a$ the chemical potential of the atoms in the state $a$.
+
+A sound changes the populations a little, each of them in its own way. There are $\kappa$ sounds. In the sound with number $j$, when the density $n$ increases by $dn$, the population $p_a$ increases by $p_a^{(j)}dn$. These numbers can be negative, but their sum over $a$ is 1. We denote by $v_j$ the speed. For $\kappa$ independent gases we would have $p_a^{(j)}=\delta_{aj}$ and $v_j=\pi\hbar p_j/m$. With interactions the states are mixed. Here is our main result.
+
+\begin{introthm}\label{A}
+For every coupling $g>0$ there are functions $S_1,\ldots,S_\kappa$ of the populations $p_1>\ldots>p_\kappa>0$, one for each sound, such that
+\[
+ \frac1{v_j}\sum_ap_a^{(j)}\,d\mu_a=dS_j ,\qquad v_j=\frac1m\sum_ap_a\,\frac{\partial S_j}{\partial p_a} ,
+\]
+for every $j=1,\ldots,\kappa$.
+\end{introthm}
+
+The function $S_j$ is $\hbar$ times the largest rapidity of a certain kind in the ground state. It plays the role of a Fermi momentum for the sound $j$, and without interaction it is $\pi\hbar p_j$. The first formula is the law. In general a differential form in several variables is not the differential of a function, and here $\frac12\kappa(\kappa-1)$ combinations of derivatives must vanish, for each of the $\kappa$ sounds. All the quantities in it can be measured in principle, and nothing remains of the solution of Sutherland. It says also that the composition of the sound is $p_a^{(j)}=v_j\,\partial S_j/\partial\mu_a$. The second formula follows from the conservation of the momentum. Together they contain the formula of Newton and Laplace $mv_j^2=\sum_ap_a^{(j)}\,\partial P/\partial p_a$, which says that $mv^2$ is the derivative of the pressure with respect to the density, along the sound.
+
+The law is a property of the solvable gas, and not of every fluid. We will see that a mixture of 2 condensates, such as the mixture of ytterbium 168 and 174 produced in Kyoto~\cite{Sg}, satisfies the formula of Newton and Laplace, but that the form on the left side is not exact, as soon as the 2 chemical potentials are different.
+
+Since the sum of the numbers $p_a^{(j)}$ is 1, we can eliminate them, and the speed too. We find that all the functions $S=S_1,\ldots,S_\kappa$ satisfy the same equation,
+\[
+ \left(\sum_ap_a\frac{\partial S}{\partial p_a}\right)\left(\sum_a\frac{\partial S}{\partial\mu_a}\right)=m .
+\]
+The chemical potentials are the derivatives of the energy, so this equation contains only the energy of the gas. Moreover, 2 different sounds are orthogonal, which means that $\sum_a\frac{\partial S_i}{\partial p_a}\cdot\frac{\partial S_j}{\partial\mu_a}=0$ for $i\neq j$. At the border $p_\kappa=0$ there are only $\kappa-1$ states, and the last sound disappears.
+
+\begin{introthm}\label{B}
+The functions $S_1,\ldots,S_\kappa$ are the only solutions of these equations which are analytic up to the border $p_\kappa=0$, which give positive speeds, and which are equal at this border to the functions of the gas with $\kappa-1$ states, with $S_\kappa=0$. So the energy, as a function of the populations, determines step by step the speeds and the compositions of all the sounds.
+\end{introthm}
+
+We have checked this with a program which knows only the values of the energy, and which finds the speeds for 2 and for 3 states. In the literature the speeds are obtained from 2 sets of data, namely from the derivatives of the chemical potentials and from the response of the gas to a motion~\cite{CPR,LYZ,YN}. The derivatives of the chemical potentials at one point are not enough. The theorem says that the missing information is contained in the energy at the other points.
+
+For equal populations there are only 2 speeds, and they satisfy the law
+\[
+ v_c^2-v_s^2=\frac{\kappa g}{2\pi\hbar}\cdot\frac{\partial(nv_s)}{\partial n}
+\]
+from~\cite{TO}, where $v_c$ is the speed of the density sound and $v_s$ is the common speed of the $\kappa-1$ spin sounds. We give a short direct proof of this formula. We also show, by a formal computation, how it comes from the equation for the function $S$ when the populations tend to be equal. The coefficient has now an explanation. It comes from the length which governs the decay of the spin rapidities.
+
+The next picture shows the 6 speeds for populations with the ratios $6:5:4:3:2:1$, divided by $\pi\hbar n/m$, which is the Fermi speed of a gas with one spin state and with the same density. The number $\gamma=mg/\hbar^2n$ measures the repulsion. For $\gamma=0$ every population has its own speed, proportional to its density. For strong repulsion the density sound reaches the Fermi speed, and the 5 other sounds stop.
+
+\begin{center}
+\begin{tikzpicture}[x=2.6cm,y=5.2cm,>=stealth,font=\small]
+\draw[->] (-1.05,0)--(3.25,0) node[right] {$\gamma$}; \draw[->] (-1,0)--(-1,1.08) node[left] {$mv/\pi\hbar n$};
+\foreach \x/\t in {-1/0.1,0/1,1/10,2/100,3/1000} \draw (\x,.012)--(\x,-.012) node[below] {$\t$};
+\foreach \y in {0.2,0.4,0.6,0.8,1} \draw (-.98,\y)--(-1.02,\y) node[left] {$\y$};
+\draw[magenta,very thick] plot coordinates {(-1,0.2867) (-0.929,0.2871) (-0.857,0.2877) (-0.786,0.2885) (-0.714,0.2897) (-0.643,0.2914) (-0.571,0.2938) (-0.5,0.297) (-0.429,0.3013) (-0.357,0.3069) (-0.286,0.314) (-0.214,0.3227) (-0.143,0.3333) (-0.071,0.3458) (0,0.3601) (0.071,0.3765) (0.143,0.3948) (0.214,0.415) (0.286,0.4372) (0.357,0.4613) (0.429,0.4872) (0.5,0.5147) (0.571,0.5437) (0.643,0.574) (0.714,0.6052) (0.786,0.637) (0.857,0.6688) (0.929,0.7003) (1,0.7308) (1.071,0.76) (1.143,0.7875) (1.214,0.813) (1.286,0.8364) (1.357,0.8575) (1.429,0.8764) (1.5,0.8932) (1.571,0.908) (1.643,0.9209) (1.714,0.9322) (1.786,0.9419) (1.857,0.9504) (1.929,0.9576) (2,0.9639) (2.071,0.9692) (2.143,0.9738) (2.214,0.9777) (2.286,0.981) (2.357,0.9839) (2.429,0.9863) (2.5,0.9883) (2.571,0.9901) (2.643,0.9916) (2.714,0.9929) (2.786,0.9939) (2.857,0.9949) (2.929,0.9956) (3,0.9963)};
+\draw[blue,very thick] plot coordinates {(-1,0.2382) (-0.929,0.2382) (-0.857,0.2382) (-0.786,0.2382) (-0.714,0.2382) (-0.643,0.2381) (-0.571,0.2378) (-0.5,0.2373) (-0.429,0.2365) (-0.357,0.2353) (-0.286,0.2337) (-0.214,0.2315) (-0.143,0.2287) (-0.071,0.2254) (0,0.2215) (0.071,0.217) (0.143,0.2119) (0.214,0.2062) (0.286,0.2) (0.357,0.1932) (0.429,0.1857) (0.5,0.1777) (0.571,0.1692) (0.643,0.16) (0.714,0.1504) (0.786,0.1404) (0.857,0.1301) (0.929,0.1197) (1,0.1092) (1.071,0.099) (1.143,0.089) (1.214,0.0795) (1.286,0.0705) (1.357,0.0622) (1.429,0.0546) (1.5,0.0477) (1.571,0.0415) (1.643,0.036) (1.714,0.0311) (1.786,0.0268) (1.857,0.0231) (1.929,0.0198) (2,0.0169) (2.071,0.0145) (2.143,0.0124) (2.214,0.0106) (2.286,0.009) (2.357,0.0077) (2.429,0.0065) (2.5,0.0056) (2.571,0.0047) (2.643,0.004) (2.714,0.0034) (2.786,0.0029) (2.857,0.0025) (2.929,0.0021) (3,0.0018)};
+\draw[brown,very thick] plot coordinates {(-1,0.1902) (-0.929,0.1901) (-0.857,0.19) (-0.786,0.1897) (-0.714,0.1894) (-0.643,0.189) (-0.571,0.1884) (-0.5,0.1876) (-0.429,0.1865) (-0.357,0.1851) (-0.286,0.1834) (-0.214,0.1812) (-0.143,0.1787) (-0.071,0.1757) (0,0.1723) (0.071,0.1685) (0.143,0.1642) (0.214,0.1595) (0.286,0.1544) (0.357,0.1488) (0.429,0.1429) (0.5,0.1365) (0.571,0.1297) (0.643,0.1225) (0.714,0.115) (0.786,0.1072) (0.857,0.0993) (0.929,0.0912) (1,0.0832) (1.071,0.0754) (1.143,0.0677) (1.214,0.0605) (1.286,0.0537) (1.357,0.0473) (1.429,0.0415) (1.5,0.0363) (1.571,0.0316) (1.643,0.0274) (1.714,0.0236) (1.786,0.0204) (1.857,0.0175) (1.929,0.015) (2,0.0129) (2.071,0.011) (2.143,0.0094) (2.214,0.008) (2.286,0.0069) (2.357,0.0058) (2.429,0.005) (2.5,0.0042) (2.571,0.0036) (2.643,0.0031) (2.714,0.0026) (2.786,0.0022) (2.857,0.0019) (2.929,0.0016) (3,0.0014)};
+\draw[magenta,thick,dashed] plot coordinates {(-1,0.1424) (-0.929,0.1422) (-0.857,0.1419) (-0.786,0.1416) (-0.714,0.1412) (-0.643,0.1407) (-0.571,0.1399) (-0.5,0.139) (-0.429,0.1379) (-0.357,0.1366) (-0.286,0.1349) (-0.214,0.133) (-0.143,0.1308) (-0.071,0.1283) (0,0.1255) (0.071,0.1224) (0.143,0.119) (0.214,0.1153) (0.286,0.1113) (0.357,0.1071) (0.429,0.1026) (0.5,0.0978) (0.571,0.0928) (0.643,0.0876) (0.714,0.0821) (0.786,0.0765) (0.857,0.0707) (0.929,0.065) (1,0.0592) (1.071,0.0536) (1.143,0.0482) (1.214,0.043) (1.286,0.0381) (1.357,0.0336) (1.429,0.0295) (1.5,0.0258) (1.571,0.0224) (1.643,0.0194) (1.714,0.0168) (1.786,0.0145) (1.857,0.0124) (1.929,0.0107) (2,0.0092) (2.071,0.0078) (2.143,0.0067) (2.214,0.0057) (2.286,0.0049) (2.357,0.0041) (2.429,0.0035) (2.5,0.003) (2.571,0.0026) (2.643,0.0022) (2.714,0.0018) (2.786,0.0016) (2.857,0.0013) (2.929,0.0011) (3,0.001)};
+\draw[blue,thick,dashed] plot coordinates {(-1,0.0946) (-0.929,0.0944) (-0.857,0.0941) (-0.786,0.0937) (-0.714,0.0933) (-0.643,0.0927) (-0.571,0.092) (-0.5,0.0912) (-0.429,0.0902) (-0.357,0.089) (-0.286,0.0876) (-0.214,0.0861) (-0.143,0.0844) (-0.071,0.0825) (0,0.0804) (0.071,0.0782) (0.143,0.0758) (0.214,0.0732) (0.286,0.0705) (0.357,0.0677) (0.429,0.0647) (0.5,0.0616) (0.571,0.0583) (0.643,0.0549) (0.714,0.0515) (0.786,0.0479) (0.857,0.0443) (0.929,0.0406) (1,0.037) (1.071,0.0335) (1.143,0.0301) (1.214,0.0268) (1.286,0.0238) (1.357,0.021) (1.429,0.0184) (1.5,0.0161) (1.571,0.014) (1.643,0.0121) (1.714,0.0105) (1.786,0.009) (1.857,0.0078) (1.929,0.0067) (2,0.0057) (2.071,0.0049) (2.143,0.0042) (2.214,0.0036) (2.286,0.003) (2.357,0.0026) (2.429,0.0022) (2.5,0.0019) (2.571,0.0016) (2.643,0.0014) (2.714,0.0012) (2.786,0.001) (2.857,0.0008) (2.929,0.0007) (3,0.0006)};
+\draw[brown,thick,dashed] plot coordinates {(-1,0.0469) (-0.929,0.0467) (-0.857,0.0465) (-0.786,0.0461) (-0.714,0.0457) (-0.643,0.0453) (-0.571,0.0447) (-0.5,0.0441) (-0.429,0.0434) (-0.357,0.0425) (-0.286,0.0417) (-0.214,0.0407) (-0.143,0.0396) (-0.071,0.0385) (0,0.0374) (0.071,0.0362) (0.143,0.0349) (0.214,0.0336) (0.286,0.0323) (0.357,0.0309) (0.429,0.0295) (0.5,0.028) (0.571,0.0265) (0.643,0.0249) (0.714,0.0233) (0.786,0.0216) (0.857,0.02) (0.929,0.0183) (1,0.0167) (1.071,0.0151) (1.143,0.0136) (1.214,0.0121) (1.286,0.0107) (1.357,0.0095) (1.429,0.0083) (1.5,0.0072) (1.571,0.0063) (1.643,0.0055) (1.714,0.0047) (1.786,0.0041) (1.857,0.0035) (1.929,0.003) (2,0.0026) (2.071,0.0022) (2.143,0.0019) (2.214,0.0016) (2.286,0.0014) (2.357,0.0012) (2.429,0.001) (2.5,0.0008) (2.571,0.0007) (2.643,0.0006) (2.714,0.0005) (2.786,0.0004) (2.857,0.0004) (2.929,0.0003) (3,0.0003)};
+\end{tikzpicture}
+\end{center}
+
+In this picture the most populated state gives the fastest sound. This is always true.
+
+\begin{introthm}\label{G}
+For $p_1>\ldots>p_\kappa>0$ and for every coupling we have $v_1>v_j$ for all $j\geq2$.
+\end{introthm}
+
+The curves in the picture do not cross, and one could expect that $v_1>v_2>\ldots>v_\kappa$ in general. But this is false for 3 states. We found populations, all of them close to $n/3$, for which the third sound is slightly faster than the second one, and we have a computer proof for this.
+
+In the second part of the paper the populations are equal. Yang and You~\cite{YY} proved that when $\kappa$ tends to infinity, the energy per atom tends to the one of a gas of bosons with the same mass and the same coupling. We want to know how large the difference is. For the gas with $\kappa$ states let $e_\kappa(l)$ be the energy per atom, as a function of the length $l=1/n$ which is available for one atom, and let $e_B(l)$ be the same function for the bosons of Lieb and Liniger~\cite{LL}. We put
+\[
+ r_\kappa=\frac{2\hbar^2}{mg}\int_0^1\frac{t^{\kappa-1}(1-t)}{1-t^\kappa}\,dt=\frac{\pi^2\hbar^2}{3mg\,\kappa^2}+O(\kappa^{-3}) .
+\]
+
+\begin{introthm}\label{C}
+At every density and for every coupling, the energy per atom is strictly decreasing in $\kappa$, and
+\[
+ e_B(l)<e_\kappa(l)<e_B(l-r_\kappa) ,
+\]
+where the second inequality is for $l>r_\kappa$.
+\end{introthm}
+
+So a fermion with $\kappa$ states costs more than a boson, but less than a boson which has lost the length $r_\kappa$. For $\kappa=1$ we have free fermions and $r_1=2\hbar^2/mg$, and the second inequality is a well known lower bound for the energy of the bosons. The best way to understand the difference between the gases is to put them at the same pressure, for instance on the 2 sides of a movable wall.
+
+\begin{introthm}\label{D}
+Let $n_\kappa,v_\kappa$ be the density and the speed of the density sound for $\kappa$ states, and $n_B,v_B$ the ones for bosons, at the same pressure $P$ and with the same coupling. Then
+\[
+ 0<\frac1{n_\kappa}-\frac1{n_B}<r_\kappa ,\qquad n_\kappa v_\kappa<n_Bv_B ,\qquad v_\kappa>v_B ,
+\]
+for every $\kappa\geq1$. The same is true for $2$ gases with $\kappa<\lambda$ states, with the length $r_\kappa-r_\lambda$. We also have $v_\kappa>v_\lambda$ at the same density.
+\end{introthm}
+
+In other words, the Pauli principle gives to every atom an additional room, which is smaller than $r_\kappa$. We will see that it decreases when the pressure increases. The product $mnv$ is called the acoustic impedance of the gas. It decides how a sound is reflected at the border between 2 media. The theorem says that at a given pressure the impedance increases with the number of spin states, although the speed decreases. For many states both statements become very precise.
+
+\begin{introthm}\label{E}
+When $\kappa\to\infty$ we have, at the same pressure,
+\[
+ \frac1{n_\kappa}=\frac1{n_B}+r_\kappa+O(\kappa^{-4}) ,\qquad n_\kappa v_\kappa=n_Bv_B+O(\kappa^{-4}) ,
+\]
+uniformly for $P$ in a compact subset of $(0,\infty)$.
+\end{introthm}
+
+So up to the order $\kappa^{-3}$ the additional room does not depend on the pressure, and the impedance does not see the number of spin states. We will also find the terms of order $\kappa^{-4}$. For the parameters of Florence the length $r_\kappa$ is $52.7$ nanometers for 2 states and $7.0$ nanometers for 6 states, while the mean distance between 2 neighbors, in the center of the cloud, is about 240 and 110 nanometers in the 2 cases.
+
+At the end we compute the speeds for the tubes of Florence, at zero temperature and in the local density approximation. From 1 state to 2 states the speed in the center of the cloud increases by $8.5$ percent, and the mean speed by $11.0$ percent. From 1 state to 6 states these numbers are $37.9$ and $45.4$ percent. In the experiment the position of the maximum of the response was measured, and it increased by $15\pm4$ and by $33\pm4$ percent. We also explain how a gas with different populations could show several sounds with the same light which was used in the experiment.
+
+Our theorems are about the equations of Sutherland for an infinite system, with the usual definition of the speeds. The passage from the atoms to these equations is standard in physics, but it is less rigorous than for the bosons of Lieb and Liniger, as explained in~\cite{ARS}. We take the equations as the starting point.
+
+The paper is organized as follows. In Section 1 we describe the gas and its equations. In Section 2 we study the $\kappa$ sounds, and in Section 3 we prove the law. In Section 4 we find the sounds from the energy, and in Section 5 we ask which sound is the fastest. Section 6 is about equal populations, and Section 7 about weak and strong repulsion. In Section 8 we compare the fermions with the bosons at the same density, in Section 9 at the same pressure, and in Section 10 for many spin states. Section 11 is about the experiment in Florence. Section 12 contains a summary of the programs and some questions.
+
+\medskip
+
+{\em Acknowledgments.} We would like to thank GPT for 2 very useful reports on this paper, and in particular for the proofs of Theorems B, C and E, for the computer proof about 3 spin states, for the terms of order $\kappa^{-4}$, and for the short proof of the law for equal populations.
+
+\section{Ytterbium atoms on a line}
+
+Ytterbium has 5 stable isotopes which are bosons and 2 which are fermions. The first condensate was made with ytterbium 174 in Kyoto~\cite{Tk}. The bosonic atoms have no spin at all, and a condensate of them is described by the equation of Gross and Pitaevskii, as for the sodium in~\cite{CLs}, with a single sound whose speed is proportional to $\sqrt{a_sn}$, where $a_s$ is the scattering length. The scattering lengths were measured in~\cite{Ki}. They are $13.33$ nanometers for the isotope 168, $5.55$ for 174 and $3.38$ for 170. So at the same density the 3 speeds are in the ratio $1.99:1.28:1$, although the masses are almost the same.
+
+We are interested in the fermion 173. Its nucleus has spin $5/2$, so there are 6 states. In the ground state the electrons have total angular momentum 0, and this is why the nuclear spin has no influence on the collisions. The scattering length is $10.55$ nanometers for any 2 different states. The atoms do not change their state in a collision, and in the experiments one can choose which states are present.
+
+When the atoms are confined in a thin tube, they move on a line. The Hamiltonian is
+\[
+ H=-\frac{\hbar^2}{2m}\sum_i\frac{\partial^2}{\partial x_i^2}+g\sum_{i<j}\delta(x_i-x_j) ,
+\]
+and it acts on wave functions which are antisymmetric for the atoms in the same state. The coupling $g$ depends on the scattering length and on the tube~\cite{O}. We put $c=mg/\hbar^2$, which is the inverse of a length, and $\gamma=c/n$. In the proofs we use the units $\hbar=2m=1$, so that $H=-\sum\partial_i^2+2c\sum\delta(x_i-x_j)$, and a free atom with momentum $k$ has the energy $k^2$ and the speed $2k$.
+
+The solution of Sutherland~\cite{Su} uses $\kappa$ kinds of numbers, called rapidities. We say that they live on $\kappa$ levels. On the first level there is one rapidity for every atom. On the level $j$ there is one for every atom which is not in the states $1,\ldots,j-1$. So the density of the rapidities on the level $j$ is
+\[
+ M_j=p_j+p_{j+1}+\ldots+p_\kappa ,
+\]
+and in particular $M_1=n$. In the ground state of an infinite system the rapidities of the level $j$ fill an interval $[-Q_j,Q_j]$, with a distribution $\rho_j$. We use the functions
+\[
+ a_1(x)=\frac1\pi\cdot\frac{c/2}{x^2+c^2/4} ,\qquad a_2(x)=\frac1\pi\cdot\frac{c}{x^2+c^2} .
+\]
+They are probability densities, with the Fourier transforms $e^{-c|\omega|/2}$ and $e^{-c|\omega|}$, so that $a_1*a_1=a_2$. For a family of functions $f=(f_1,\ldots,f_\kappa)$ on the line we denote by $f_j^{in}$ the restriction of $f_j$ to $[-Q_j,Q_j]$, extended by 0, and we put
+\[
+ (Tf)_1=a_1*f_2^{in} ,\qquad (Tf)_j=a_1*(f_{j-1}^{in}+f_{j+1}^{in})-a_2*f_j^{in}\quad(j\geq2) ,
+\]
+with $f_{\kappa+1}=0$. The equations of Sutherland are then
+\[
+ \rho=\frac1{2\pi}e_1+T\rho ,\qquad M_j=\int_{-Q_j}^{Q_j}\rho_j(x)\,dx ,
+\]
+where $e_i$ denotes the family with the constant function 1 on the level $i$ and 0 on the other levels. The energy per unit length is $E=\int k^2\rho_1(k)\,dk$ over $[-Q_1,Q_1]$.
+
+The thermodynamics of this gas was studied by Schlottmann~\cite{Sc}, and the ground state and its excitations in~\cite{Sd}. The energy for weak and strong repulsion was found by Guan, Ma and Wilson~\cite{GMW}. For a review of the subject we refer to~\cite{GBL}. The picture shows the intervals for 3 states, with the populations $5:3:2$ and with $\gamma=1$, in units of $c$. The areas under the curves are the densities $M_1,M_2,M_3$.
+
+\begin{center}
+\begin{tikzpicture}[x=2.5cm,y=9cm,>=stealth,font=\small]
+\draw[->] (-2.45,0)--(2.6,0) node[right] {$x/c$}; \draw[->] (-2.4,0)--(-2.4,.36) node[left] {$\rho_j$};
+\foreach \x in {-2,-1,0,1,2} \draw (\x,.007)--(\x,-.007) node[below] {$\x$};
+\foreach \y in {0.1,0.2,0.3} \draw (-2.37,\y)--(-2.43,\y) node[left] {$\y$};
+\draw[magenta,very thick] plot coordinates {(-1.883,0) (-1.883,0.1945) (-1.789,0.1999) (-1.695,0.2065) (-1.600,0.2142) (-1.506,0.2230) (-1.412,0.2326) (-1.318,0.2425) (-1.224,0.2522) (-1.130,0.2612) (-1.036,0.2693) (-0.941,0.2765) (-0.847,0.2828) (-0.753,0.2883) (-0.659,0.2929) (-0.565,0.2969) (-0.471,0.3001) (-0.377,0.3028) (-0.282,0.3048) (-0.188,0.3062) (-0.094,0.3070) (0.000,0.3073) (0.094,0.3070) (0.188,0.3062) (0.282,0.3048) (0.377,0.3028) (0.471,0.3001) (0.565,0.2969) (0.659,0.2929) (0.753,0.2883) (0.847,0.2828) (0.941,0.2765) (1.036,0.2693) (1.130,0.2612) (1.224,0.2522) (1.318,0.2425) (1.412,0.2326) (1.506,0.2230) (1.600,0.2142) (1.695,0.2065) (1.789,0.1999) (1.883,0.1945) (1.883,0)};
+\draw[blue,very thick] plot coordinates {(-1.414,0) (-1.414,0.1283) (-1.343,0.1350) (-1.273,0.1415) (-1.202,0.1478) (-1.131,0.1540) (-1.061,0.1600) (-0.990,0.1656) (-0.919,0.1709) (-0.848,0.1757) (-0.778,0.1800) (-0.707,0.1838) (-0.636,0.1872) (-0.566,0.1901) (-0.495,0.1926) (-0.424,0.1946) (-0.354,0.1964) (-0.283,0.1977) (-0.212,0.1988) (-0.141,0.1995) (-0.071,0.2000) (0.000,0.2001) (0.071,0.2000) (0.141,0.1995) (0.212,0.1988) (0.283,0.1977) (0.354,0.1964) (0.424,0.1946) (0.495,0.1926) (0.566,0.1901) (0.636,0.1872) (0.707,0.1838) (0.778,0.1800) (0.848,0.1757) (0.919,0.1709) (0.990,0.1656) (1.061,0.1600) (1.131,0.1540) (1.202,0.1478) (1.273,0.1415) (1.343,0.1350) (1.414,0.1283) (1.414,0)};
+\draw[brown,very thick] plot coordinates {(-1.099,0) (-1.099,0.0719) (-1.044,0.0752) (-0.989,0.0782) (-0.934,0.0810) (-0.879,0.0835) (-0.824,0.0857) (-0.769,0.0876) (-0.714,0.0894) (-0.659,0.0910) (-0.604,0.0924) (-0.550,0.0936) (-0.495,0.0947) (-0.440,0.0957) (-0.385,0.0965) (-0.330,0.0972) (-0.275,0.0977) (-0.220,0.0982) (-0.165,0.0986) (-0.110,0.0988) (-0.055,0.0990) (0.000,0.0990) (0.055,0.0990) (0.110,0.0988) (0.165,0.0986) (0.220,0.0982) (0.275,0.0977) (0.330,0.0972) (0.385,0.0965) (0.440,0.0957) (0.495,0.0947) (0.550,0.0936) (0.604,0.0924) (0.659,0.0910) (0.714,0.0894) (0.769,0.0876) (0.824,0.0857) (0.879,0.0835) (0.934,0.0810) (0.989,0.0782) (1.044,0.0752) (1.099,0.0719) (1.099,0)};
+\node[magenta] at (0,.275) {level 1}; \node[blue] at (0,.165) {level 2}; \node[brown] at (0,.05) {level 3};
+\end{tikzpicture}
+\end{center}
+
+In what follows the edges $Q_1,\ldots,Q_\kappa$ are finite positive numbers. This means that all the populations are different, as we will see. Equal populations correspond to infinite edges.
+
+\section{One sound for each population}
+
+The first point is that the equations can be solved, for all values of the edges. We say that the function $h^{dr}=(1-T)^{-1}h$ is obtained from $h$ by dressing.
+
+\begin{lem}\label{inv}
+For all $Q_1,\ldots,Q_\kappa>0$ the operator $1-T$ is positive and invertible on the space of families of square integrable functions on the intervals $[-Q_j,Q_j]$.
+\end{lem}
+
+\begin{proof}
+The operator $T$ is compact and symmetric. For a family $f$ supported on the intervals, with $t=e^{-c|\omega|/2}$, we have
+\[
+ \langle f,(1-T)f\rangle=\frac1{2\pi}\int\sum_{j=1}^\kappa\big|\widehat f_j(\omega)-t\,\widehat f_{j+1}(\omega)\big|^2d\omega .
+\]
+Indeed, the coefficient of $|\widehat f_j|^2$ is $1$ for $j=1$ and $1+t^2$ for $j\geq2$, and the mixed terms give $-2t\,Re(\widehat f_j\overline{\widehat f_{j+1}})$. If the integral is 0, then $\widehat f_\kappa=0$, and then $\widehat f_{\kappa-1}=0$, and so on. So the kernel of $1-T$ is 0, and $1-T$ is invertible because $T$ is compact.
+\end{proof}
+
+In this proof the level $j$ interacts only with the level $j+1$, and the formula has the same form for any number of levels. The solution is defined first on the intervals, and then on the whole line by the equation. It is analytic in $x$, and in the edges. We will need 2 dressed families,
+\[
+ \xi=(e_1)^{dr}=2\pi\rho ,\qquad \eta=(2k\,e_1)^{dr} .
+\]
+The first one is even and the second one is odd. The dressed charges are the numbers
+\[
+ Z_{ij}=(e_i)^{dr}_j(Q_j) ,
+\]
+so that $Z_{1j}=2\pi\rho_j(Q_j)$. We need to know the signs.
+
+\begin{lem}\label{pos}
+We have $\xi_j>0$ on the whole line, and $\eta_j(x)>0$ for $x>0$, for every $j$. Moreover $p_1>p_2>\ldots>p_\kappa>0$.
+\end{lem}
+
+\begin{proof}
+Let $f$ be one of the families $\xi$ and $\eta$, let $b=1$ or $b=2x$ be the source on the first level, and write $f_j^{out}=f_j-f_j^{in}$. For $j\geq2$ the equation is $f_j+a_2*f_j^{in}=a_1*(f_{j-1}^{in}+f_{j+1}^{in})$. We add $a_2*f_j^{out}$ on both sides and we divide by $1+t^2$ in Fourier transform. This gives
+\[
+ f_1=b+a_1*f_2^{in} ,\qquad f_j=s*(f_{j-1}^{in}+f_{j+1}^{in})+J*f_j^{out}\quad(j\geq2) ,
+\]
+where $\widehat s=t/(1+t^2)$ and $J=a_1*s$. We have $s(x)=1/(2c\cosh(\pi x/c))$. So $a_1,s,J$ are positive, even and strictly decreasing in $|x|$, and their integrals are $1$, $\frac12$ and $\frac12$. We write the system as $f=be_1+Af$, where $A$ is an operator with positive kernels.
+
+For $\kappa\geq2$ let $\alpha=\pi/2\kappa$, and consider the norm $\sum_jw_j\int|f_j|$ with $w_1=\frac12$ and $w_j=\cos((j-1)\alpha)$ for $j\geq2$. The operator $A$ sends $f_j^{in}$ to the levels $j-1$ and $j+1$, and it sends $f_j^{out}$ to the level $j$. We have
+\[
+ \frac{w_2}2=w_1\cos\alpha ,\qquad w_1+\frac{w_3}2=w_2\cos\alpha ,\qquad \frac{w_{j-1}+w_{j+1}}2=w_j\cos\alpha\quad(j\geq3) ,
+\]
+with $w_{\kappa+1}=0$. So $A$ multiplies the norm by at most $\cos\alpha<1$. The family $f-be_1$ is integrable, by the first form of the equations. Therefore $f-be_1=\sum_{k\geq1}A^k(be_1)$. For $\xi$ all the terms are $\geq0$. Since $\xi_1\geq1$, the equation gives $\xi_2>0$ everywhere, then $\xi_3>0$, and so on. For $\eta$ the argument is the same on the half-line. Indeed, for an odd function $h$, for an even kernel $K$ and for $x>0$ we have $(K*h)(x)=\int_0^\infty(K(x-y)-K(x+y))h(y)\,dy$, and the new kernel is positive.
+
+Finally, we integrate the original equation for $\xi_j$ over the line. We obtain that $\int\xi_j^{out}$ is equal to $2\pi(M_{j-1}+M_{j+1}-2M_j)=2\pi(p_{j-1}-p_j)$, for $j\geq2$. So $p_{j-1}>p_j$, and the last population is $M_\kappa>0$.
+\end{proof}
+
+The excitations of the gas with small energy are near the edges. When a rapidity is added or removed on the level $j$ at the point $x$, the momentum and the energy change with the derivatives $2\pi\rho_j=\xi_j$ and $\eta_j$. So the speed of the sound with number $j$ is
+\[
+ v_j=\frac{\eta_j(Q_j)}{\xi_j(Q_j)} .
+\]
+This is the usual definition, see~\cite{FK,GBL,IKR}. By Lemma~\ref{pos} the $\kappa$ speeds are positive. In this sound only the edge $Q_j$ moves, and the other edges stay in place. In the last picture, one of the vertical lines moves a little. So the change of the populations in the sound $j$ is given by the derivatives with respect to $Q_j$. We compute them now.
+
+We consider the energy as a function $E(M_1,\ldots,M_\kappa)$, and we put $h_i=\partial E/\partial M_i$. Since $dE=\sum h_idM_i=\sum\mu_adp_a$, we have $\mu_a=h_1+\ldots+h_a$. The pressure is $P=\sum h_iM_i-E$.
+
+\begin{prop}\label{dq}
+The matrix $Z$ is invertible, and we have the following formulas, where $\eta_j=\eta_j(Q_j)$,
+\[
+ \frac{\partial M_i}{\partial Q_j}=\frac1\pi Z_{1j}Z_{ij} ,\qquad \sum_iZ_{ij}\,dh_i=\eta_j\,dQ_j ,\qquad 2M_i=\frac1\pi\sum_j\eta_jZ_{ij} .
+\]
+In particular the matrix $\partial M_i/\partial Q_j$ is invertible.
+\end{prop}
+
+\begin{proof}
+Let $R=(1-T)^{-1}T$, with kernel $R_{il}(x,y)$, and let $R_j^\pm$ be the family $R_{ij}(x,\pm Q_j)$. For a family $f=h^{dr}$ which is even ($\sigma=1$) or odd ($\sigma=-1$) we have
+\[
+ \frac{\partial f}{\partial Q_j}=f_j(Q_j)(R_j^++\sigma R_j^-) ,\qquad f'=(h')^{dr}-\sum_jf_j(Q_j)(R_j^+-\sigma R_j^-) .
+\]
+The first formula follows by differentiation of the equation with respect to the end points. The second one follows by integration by parts, because the kernels depend only on $x-y$.
+
+(1) We have $M_i=\frac1{2\pi}\langle e_i,\xi\rangle$, over the intervals. The derivative with respect to $Q_j$ has the end points and the term with $R_j^\pm$. Since $R$ is symmetric, $\delta_{ij}+\langle e_i,R_j^+\rangle=Z_{ij}$. This gives $\frac1{2\pi}\cdot2\xi_j(Q_j)Z_{ij}$.
+
+(2) Let $\varepsilon=(k^2e_1-\sum h_ie_i)^{dr}$, where the numbers $h_i$ are chosen such that $\varepsilon_j(Q_j)=0$ for all $j$. Then $E-\sum h_iM_i=\frac1{2\pi}\langle e_1,\varepsilon\rangle$. When we differentiate, the edges give nothing, and we get $d(E-\sum h_iM_i)=-\sum M_idh_i$. So these $h_i$ are the derivatives of $E$, and $P=-\frac1{2\pi}\langle e_1,\varepsilon\rangle$. By the second formula above we also have $\varepsilon'=\eta$. Now we differentiate the relation $\varepsilon_j(Q_j)=0$, and we obtain $\eta_jdQ_j-\sum_iZ_{ij}dh_i=0$.
+
+(3) We have $\langle e_i,(2e_1)^{dr}\rangle=2\langle(e_i)^{dr},e_1\rangle=4\pi M_i$. On the other hand $(2e_1)^{dr}=\eta'+\sum_j\eta_j(R_j^++R_j^-)$. The integral of $\eta'_i$ over its interval is $2\eta_i$, and the other terms are $2\sum_j\eta_j(Z_{ij}-\delta_{ij})$. The sum is $2\sum_j\eta_jZ_{ij}$.
+
+It remains to prove that $Z$ is invertible. If $\sum_iy_iZ_{ij}=0$ for all $j$, then the family $f=(\sum y_ie_i)^{dr}$ vanishes at all the edges. By the formula above we get $f'=0$, so $f$ is constant on every interval, and then $f=0$ there. From $f=\sum y_ie_i+Tf$ we get $y=0$.
+\end{proof}
+
+The third formula expresses the fact that the momentum per unit length is $m$ times the flow of atoms. Formulas of this type are known for similar gases, see~\cite{CPR,FK,IKR}. In the language of~\cite{FK,YN} the matrix $D=\frac1\pi Z\,diag(v_j)\,Z^t$ describes the flows of the conserved quantities, and its first row is known, $D_{1i}=2M_i$. For $\kappa=2$ there is one entry left, and it is not determined by the relations in~\cite{YN}.
+
+We will also use the edges as functions of the populations. For this we need to know that they are determined by the populations. The reason is that the ground state gives the largest pressure.
+
+\begin{prop}\label{max}
+Let $h_1,\ldots,h_\kappa$ and $P$ correspond to the edges $Q_1,\ldots,Q_\kappa$. For all the other edges $\tilde Q_1,\ldots,\tilde Q_\kappa$, with densities $\tilde M_i$ and energy $\tilde E$, we have $\sum_ih_i\tilde M_i-\tilde E<P$. In particular different edges give different populations, and $Q_1,\ldots,Q_\kappa$ are smooth functions of the populations.
+\end{prop}
+
+\begin{proof}
+Since $\varepsilon'=\eta$ and $\varepsilon_j(Q_j)=0$, Lemma~\ref{pos} shows that $\varepsilon_j<0$ inside of $(-Q_j,Q_j)$ and $\varepsilon_j>0$ outside. Let $\tilde\rho$ be the distributions for the other edges, and let $\varepsilon^{in},\varepsilon^{out}$ and $\tilde\rho^{in},\tilde\rho^{out}$ be the parts inside and outside of the respective intervals. Let $T_0$ be the operator given by the convolutions in the definition of $T$, without any restriction to intervals. On the whole line we have
+\[
+ \varepsilon=k^2e_1-\sum_ih_ie_i+T_0\varepsilon^{in} ,\qquad \tilde\rho=\frac1{2\pi}e_1+T_0\tilde\rho^{in} .
+\]
+We compute $\tilde E-\sum h_i\tilde M_i=\langle\tilde\rho^{in},\varepsilon-T_0\varepsilon^{in}\rangle$. Since $T_0$ is symmetric, this is
+\[
+ \langle\tilde\rho^{in},\varepsilon\rangle-\langle\tilde\rho,\varepsilon^{in}\rangle+\frac1{2\pi}\langle e_1,\varepsilon^{in}\rangle=\langle\tilde\rho^{in},\varepsilon^{out}\rangle-\langle\tilde\rho^{out},\varepsilon^{in}\rangle-P .
+\]
+By Lemma~\ref{pos} we have $\tilde\rho>0$, so the term $\langle\tilde\rho^{in},\varepsilon^{out}\rangle$ is $\geq0$, the term $\langle\tilde\rho^{out},\varepsilon^{in}\rangle$ is $\leq0$, and one of them is not 0 if the edges are different. This proves the inequality. If 2 different choices of edges had the same densities $M_i$, then we could use the inequality for both of them. We would get $\tilde E>E$ and $E>\tilde E$, a contradiction. The function is smooth by Proposition~\ref{dq}.
+\end{proof}
+
+It remains to see which populations are obtained in this way. The answer is the best possible one.
+
+\begin{prop}\label{all}
+For all numbers $p_1>\ldots>p_\kappa>0$ there is exactly one choice of the edges with these populations. The edges are analytic functions of the populations, and conversely.
+\end{prop}
+
+\begin{proof}
+If we rescale all the intervals to $[-1,1]$, then the kernels are analytic in the edges, and so are the solutions. By Proposition~\ref{dq} the map from the edges to the populations is locally invertible, so its image is open in the set $p_1>\ldots>p_\kappa>0$. This set is connected, so it is enough to prove that the image is closed in it.
+
+Consider a sequence of edges such that the populations converge, with a limit in this set. By the equations we have $\rho_1\geq\frac1{2\pi}$, so $Q_1\leq\pi n$. The functions $\rho_j$ are uniformly bounded, because the numbers $M_j$ are bounded. Since $M_j$ has a positive limit, no edge tends to 0. Suppose that some of the other edges tend to infinity. We pass to a subsequence such that all the edges have limits, and such that the measures $\rho_j^{in}dx$, and for $j\geq2$ also $\rho_j^{out}dx$, converge on all continuous functions with compact support. In the limit some mass can be lost at infinity. Let $u_j$ and $b_j$ be the lost masses, with $b_j$ for $j\geq2$ only. The convolution of $a_1$ or $a_2$ with a function with compact support vanishes at infinity, so the limits satisfy the same equations, as equalities between measures. We integrate them, and we compare with the limits of the integrated equations. We get
+\[
+ 2u_j+b_j=u_{j-1}+u_{j+1}\quad(j\geq2) ,\qquad u_1=u_{\kappa+1}=0 .
+\]
+So $u$ is a convex sequence which vanishes at both ends. Since $u_j\geq0$ we get $u=0$ and $b=0$. But if $Q_j\to\infty$ then the whole mass of $\rho_j^{out}$ is lost, and this mass tends to the limit of $p_{j-1}-p_j$, which is not 0. This is a contradiction. So the edges have finite positive limits, and by continuity they give the limits of the populations.
+\end{proof}
+
+From now on we can use the edges or the populations as coordinates. This is what we need for the law.
+
+\section{The law of the sounds}
+
+In the sound $j$ only $Q_j$ moves, so $dM_i$ is proportional to $Z_{ij}$, with a positive factor on the first level. We normalize by $dn=dM_1=1$. The composition of the sound is
+\[
+ w_{ij}=\frac{Z_{ij}}{Z_{1j}} ,\qquad p_a^{(j)}=w_{aj}-w_{a+1,j} ,
+\]
+with $w_{\kappa+1,j}=0$. So $\sum_ap_a^{(j)}=w_{1j}=1$. Every sound changes the total density, if the populations are different. There is no pure spin sound here.
+
+\begin{thm}\label{law}
+For all populations $p_1>\ldots>p_\kappa>0$ and for every $j=1,\ldots,\kappa$ we have
+\[
+ \frac1{v_j}\sum_ap_a^{(j)}\,d\mu_a=dQ_j ,\qquad v_j=2\sum_ap_a\,\frac{\partial Q_j}{\partial p_a} .
+\]
+In the usual units these are the formulas in Theorem~\ref{A}, with $S_j=\hbar Q_j$.
+\end{thm}
+
+\begin{proof}
+Since $M_i=\sum_{a\geq i}p_a$ and $\mu_a=\sum_{i\leq a}h_i$, we have $\sum_ap_a^{(j)}d\mu_a=\sum_iw_{ij}dh_i$. By the second formula of Proposition~\ref{dq} this is $\eta_jdQ_j/Z_{1j}=v_jdQ_j$, and the first statement is proved.
+
+For the second statement we combine the first and the third formula of Proposition~\ref{dq}. Since $\eta_l=v_lZ_{1l}$, they give $2M_i=\sum_lv_l\,\partial M_i/\partial Q_l$. Hence
+\[
+ 2\sum_ap_a\,\frac{\partial Q_j}{\partial p_a}=2\sum_iM_i\,\frac{\partial Q_j}{\partial M_i}=\sum_lv_l\sum_i\frac{\partial Q_j}{\partial M_i}\cdot\frac{\partial M_i}{\partial Q_l}=v_j .
+\]
+In the usual units the speed $2k$ becomes $\hbar k/m$, so the factor 2 becomes $\hbar/m$, and an energy divided by a speed is a momentum $\hbar\,dQ_j$.
+\end{proof}
+
+The proof is short, but the statement is about quantities which can be observed. Let us see what it says for free atoms. There $\mu_a=\pi^2p_a^2$ and $v_j=2\pi p_j$, so the form is $2\pi^2p_jdp_j/2\pi p_j=\pi\,dp_j$, and $Q_j=\pi p_j$. With interactions $\hbar Q_j$ plays the role of a Fermi momentum of the sound $j$. If the populations change in such a way that only one of these numbers changes, then only one sound takes part.
+
+We get back the formula of Newton and Laplace as follows. From $dP=\sum_bp_bd\mu_b$ and from the symmetry of the matrix $\partial\mu_a/\partial p_b$ we obtain
+\[
+ 2\sum_ap_a^{(j)}\,\frac{\partial P}{\partial p_a}=2\sum_{a,b}p_a^{(j)}\,\frac{\partial\mu_a}{\partial p_b}\,p_b=2v_j\sum_bp_b\,\frac{\partial Q_j}{\partial p_b}=v_j^2 ,
+\]
+which is $mv_j^2=\sum_ap_a^{(j)}\partial P/\partial p_a$ in the usual units.
+
+For $\kappa=1$ the law is empty, and we recover the relation $d\mu=v\,\hbar\,dQ$ of a gas with one sound. For $\kappa\geq2$ it says that
+\[
+ \frac{\partial}{\partial p_b}\left(\frac1{v_j}\sum_dp_d^{(j)}\frac{\partial\mu_d}{\partial p_a}\right)=\frac{\partial}{\partial p_a}\left(\frac1{v_j}\sum_dp_d^{(j)}\frac{\partial\mu_d}{\partial p_b}\right) ,
+\]
+for all $a,b,j$. We tested this with the program \texttt{law.py}, in the coordinates given by the populations. We compute the second derivatives of $E$ at fixed populations by finite differences, then the sounds as eigenvectors of the matrix $D$ times these derivatives, and then the 2 sides of the last formula by finite differences again. The matrix $D$ comes from the dressed charges. For 5 choices with 2, 3 and 4 populations the 2 sides agree, up to an error which is about $10^{-4}$ of the size of the derivatives, or less. The error is divided by about 16 when the step is divided by 2, as it should, until we reach the rounding errors. If we replace $v_j$ by $v_j^2$ in the formula, then the 2 sides differ by 2 to 22 percent.
+
+The speeds and the matrix $D$ were tested independently with \texttt{finite.py}, which solves the equations of Sutherland for a finite number of atoms, up to 125 atoms in 5 states. The energy of the ground state on a ring of length $L$ is $LE-\frac\pi{6L}\sum v_j$ up to smaller terms. This gives the sum of the speeds with an error below $10^{-5}$. The entries of $D$ come from the energy with twisted boundary conditions on the $\kappa$ levels, with an error below $5\cdot10^{-5}$.
+
+\subsection*{Is the law true for other fluids?}
+
+The formula of Newton and Laplace is general. The exactness is not general, as the following example shows. Consider 2 condensates with densities $p_1,p_2$, with the same mass and with the energy
+\[
+ E=\frac12\left(g_1p_1^2+g_2p_2^2\right)+g_{12}\,p_1p_2 ,
+\]
+with $g_1,g_2>0$, $g_{12}\neq0$ and $g_{12}^2<g_1g_2$. This is the case of ytterbium 168 and 174, if we neglect the small difference of the masses. There are 2 sounds, and their speeds are again determined by the energy. The numbers $mv_j^2$ are the eigenvalues of the matrix $(p_a\,\partial\mu_a/\partial p_b)$, and the eigenvectors are the compositions. If the sum of the entries of an eigenvector $w$ is 0, then $\sum\mu_aw_a=0$, because this number is a multiple of the sum, and so $\mu_1=\mu_2$. For $\mu_1\neq\mu_2$ we can therefore use the normalization $\sum w_a=1$.
+
+\begin{prop}\label{gp}
+Let $\theta_j=\frac1{v_j}(p_1^{(j)}d\mu_1+p_2^{(j)}d\mu_2)$ for $j=1,2$. At every point where $\mu_1\neq\mu_2$ we have $d\theta_1\neq0$ and $d\theta_2\neq0$. So these forms are not exact on any open set.
+\end{prop}
+
+\begin{proof}
+Let $w=(w_1,w_2)$ be the composition of one of the sounds and let $\sigma=mv^2$. Let $G$ be the matrix of the couplings, so that $\mu=Gp$ and $(Gw)_a=\sigma w_a/p_a$. When we multiply both densities by $\tau$, the vector $w$ does not change and $v$ is multiplied by $\sqrt\tau$. So the form $\theta=\frac1v\sum_a(Gw)_adp_a$ has the degree $\frac12$, and its value on the vector $p$ is $\frac1vw^tGp=\frac1v\sigma\sum w_a=mv$. By Cartan's formula, if $d\theta=0$ at some point then $\frac12\theta=d(mv)$ at this point, which means $Gw=\nabla\sigma$.
+
+On the other hand, we can differentiate $w^tGw=\sigma\sum w_b^2/p_b$ in the direction $a$. Since $w$ is a critical point of the quotient, only the explicit $p_a$ and $\sigma$ contribute, and we get
+\[
+ \frac{\partial\sigma}{\partial p_a}=\sigma\,\frac{w_a^2}{p_a^2}\left(\sum_b\frac{w_b^2}{p_b}\right)^{-1} .
+\]
+We have $w_1,w_2\neq0$ because $g_{12}\neq0$. So the equality with $(Gw)_a=\sigma w_a/p_a$ gives the same value of $w_a/p_a$ for $a=1,2$. Then $w$ is proportional to $p$, and $\mu_a=(Gp)_a$ is proportional to $\sigma w_a/p_a$, so $\mu_1=\mu_2$.
+\end{proof}
+
+For $g_1=g_2=1$, $g_{12}=0.4$ and $p_1=1$, $p_2=0.7$ the 2 mixed derivatives differ by 10 percent for the fast sound and by 17 percent for the slow one. So the violation is not small.
+
+What is special with our gas is known in hydrodynamics. The state of the moving gas is described by $2\kappa$ edges, 2 on each level, and each of them is transported with its own speed. Such variables are called Riemann invariants. A fluid with 2 equations always has them, but a fluid with 4 equations or more has them only in exceptional cases. For the bosons on a line this description was found in~\cite{DDKY}, and for 2 spin states it was used in~\cite{SCP}. The geometry behind it was developed by Tsarev~\cite{Ts}, and the kinetic equations of soliton gases give similar examples~\cite{BCD,EKPZ}. In this language, the formula $\partial n/\partial Q_j=Z_{1j}^2/\pi$ says that the metric $\sum Z_{1j}^2dQ_j^2$ has the potential $\pi n$, a property named after Egorov. For the mixture of bosons and fermions, formulas for the derivatives with respect to the edges and for the speeds were found in~\cite{CPR}. Our law expresses the existence of the edges in terms of the energy and of the sounds at rest. We did not find it in this form in the literature.
+
+\section{The sounds from the energy}
+
+We use the coordinates $M=(M_1,\ldots,M_\kappa)$, where the levels are counted instead of the states. Let $H$ be the matrix of the second derivatives of the energy $E(M)$. We have $dh=H\,dM$ and $\mu_a=h_1+\ldots+h_a$. So a derivative with respect to all the chemical potentials, all of them increasing by the same amount, is a derivative with respect to $h_1$. Since $\partial Q/\partial h=H^{-1}\nabla Q$, the equations from the introduction are
+\[
+ 2(M\cdot\nabla Q_j)\,(e_1\cdot H^{-1}\nabla Q_j)=1 ,\qquad \nabla Q_i\cdot H^{-1}\nabla Q_j=0\quad(i\neq j) ,
+\]
+in the units $\hbar=2m=1$, for all populations $p_1>\ldots>p_\kappa>0$. The first one follows from Theorem~\ref{law}, because the 2 factors are $v_j$ and $1/v_j$. The second one follows from the formulas
+\[
+ \nabla Q_j=\frac{Hw_j}{v_j} ,\qquad H=\pi(Z^t)^{-1}diag(v_1,\ldots,v_\kappa)\,Z^{-1} ,
+\]
+where $w_j=(w_{ij})_i$ is a column of $Z$ divided by its first entry. The formula for $H$ is a consequence of the first 2 formulas in Proposition~\ref{dq}, and it shows that $H$ is positive.
+
+The equation for $Q_j$ is of the type of Hamilton and Jacobi, and its coefficients depend only on the energy. It has many solutions. For instance, for the energy $E=\frac12(n^2+M_2^2)$, which is not the one of our gas, all the functions $\sqrt{2(n+wM_2)}$ are solutions, for every constant $w$ with $\frac12<w<2$, and also with $-1/w$ instead of $w$. These 2 solutions are orthogonal, and they are defined for $0<M_2<\frac n2$. So the equations alone do not determine the sounds. We need to know what happens at the border.
+
+\begin{thm}\label{rebuild}
+Let $S_1,\ldots,S_\kappa$ be functions of the populations, analytic for $p_1>\ldots>p_\kappa>0$ and also at the points of the border with $p_1>\ldots>p_{\kappa-1}>p_\kappa=0$, which satisfy the equations above and $M\cdot\nabla S_j>0$. Suppose that at the border $S_\kappa=0$, and that $S_1,\ldots,S_{\kappa-1}$ are the edges of the gas with $\kappa-1$ states. Then $S_j=Q_j$ for every $j$.
+\end{thm}
+
+\begin{proof}
+First we look at the edges themselves. Let $Q_\kappa\to0$. The last level disappears from the equations of the other ones, and we find the gas with $\kappa-1$ states. For $Q_\kappa=0$ we have $Z_{\kappa\kappa}=1$ and $Z_{\kappa j}=0$ for $j<\kappa$, and also $v_\kappa=0$, because $\eta_\kappa$ is odd. The number $u_1=Z_{1\kappa}=\xi_\kappa(0)$ is positive. By rescaling the intervals we see that the populations are analytic functions of the edges near $Q_\kappa=0$. The derivative of $M_\kappa$ with respect to $Q_\kappa$ is $u_1/\pi\neq0$, and the one with respect to the other edges is 0. So the edges and the energy are analytic functions of the populations at the border, and $Q_1,\ldots,Q_\kappa$ satisfy the assumptions of the theorem.
+
+We multiply the first equation by $\det H$, and we obtain the regular equation
+\[
+ 2(M\cdot\nabla S)\,(e_1\cdot adj(H)\nabla S)=\det H ,
+\]
+where $adj(H)$ is the matrix of the cofactors. At the border the formula for $H$ shows that its kernel is generated by the vector $u=(Z_{1\kappa},\ldots,Z_{\kappa\kappa})$, whose last entry is 1. So there $adj(H)=d\,uu^t$, where $d>0$ is the determinant of the first $\kappa-1$ rows and columns of $H$. For $j<\kappa$ we have $M\cdot\nabla S_j=v_j/2>0$ at the border, where $M_\kappa=0$ and where $v_j$ is a speed of the smaller gas. So the equation gives $u\cdot\nabla S_j=0$, and this determines the derivative $\partial S_j/\partial M_\kappa$ from the values of $S_j$ at the border. When we differentiate the equation several times with respect to $M_\kappa$, the highest derivative of $S_j$ appears at the border with the coefficient
+\[
+ 2(M\cdot\nabla S_j)\,(e_1\cdot adj(H)e_\kappa)=v_jd\,u_1>0 .
+\]
+So all these derivatives are determined, one after the other. Two analytic functions with the same derivatives at a point of the border are equal, because the set of the populations is connected. Hence $S_j=Q_j$ for $j<\kappa$.
+
+The vector $\nabla S_\kappa$ is orthogonal to $\nabla Q_1,\ldots,\nabla Q_{\kappa-1}$ for the scalar product given by $H^{-1}$, so it is proportional to $\nabla Q_\kappa$. The first equation says that the coefficient is $\pm1$, and the sign is $+$ because $M\cdot\nabla S_\kappa>0$. Since both functions vanish at the border, we have $S_\kappa=Q_\kappa$.
+\end{proof}
+
+For $\kappa=1$ the equation is $2n\,Q'(n)^2=E''(n)$, and with $E=\frac{\pi^2}3n^3$ it gives $Q=\pi n$, with $Q(0)=0$. So the theorem gives a procedure. We start with one state. At each step we know the functions at the border, we extend them to the interior by the differential equation, and we find the last one by orthogonality. After $\kappa$ steps we have all the edges, and then the speeds $v_j=2M\cdot\nabla Q_j$ and the compositions $w_j=v_jH^{-1}\nabla Q_j$.
+
+The program \texttt{rebuild.py} does this for 2 and 3 states. It uses only the values of $E$ on a grid. They are replaced by a polynomial, and the differential equation is solved along its characteristics, starting at the border. For $\kappa=2$ and $n=c$, $M_2=0.25c$ we find the speeds $4.725358$ and $1.546170$, in units of $c$. For $\kappa=3$ and $n=c$, $M_2=0.28c$, $M_3=0.06c$ we find $4.539454$, $1.387537$ and $0.330150$. In the 2 cases the edges give the same digits.
+
+This is a statement about exact data, and we do not discuss what happens when the energy is known with some error. We only remark that the second derivatives of $E$ at a single point are not enough. Indeed, by the formula for $H$, the vectors $b_j=Z_{1j}w_j/\sqrt{\pi v_j}$ form an orthonormal basis for the scalar product given by $H$. If we apply a small rotation to this basis, then the new vectors satisfy the same algebraic equations at this point, with other speeds. The theorem needs the energy on a region which connects the point with the border.
+
+\section{Which sound is the fastest?}
+
+Without interaction the order of the speeds is the order of the populations. What remains of this for a repulsive gas? The next picture shows the 2 speeds for $\kappa=2$ as functions of $p_2/n$, divided by $\pi\hbar n/m$, for $\gamma=1$ (thick) and for $\gamma=10$ (dashed).
+
+\begin{center}
+\begin{tikzpicture}[x=17cm,y=4.6cm,>=stealth,font=\small]
+\draw[->] (0,0)--(.53,0) node[right] {$p_2/n$}; \draw[->] (0,0)--(0,1.12) node[left] {$mv/\pi\hbar n$};
+\foreach \x in {0,0.1,0.2,0.3,0.4,0.5} \draw (\x,.013)--(\x,-.013) node[below] {$\x$};
+\foreach \y in {0.2,0.4,0.6,0.8,1} \draw (.003,\y)--(-.003,\y) node[left] {$\y$};
+\draw[magenta,very thick] plot coordinates {(0.004,0.996) (0.016,0.9838) (0.028,0.9716) (0.041,0.9595) (0.053,0.9473) (0.065,0.9352) (0.077,0.923) (0.089,0.9108) (0.102,0.8987) (0.114,0.8866) (0.126,0.8745) (0.138,0.8623) (0.15,0.8502) (0.163,0.8381) (0.175,0.8261) (0.187,0.814) (0.199,0.8019) (0.211,0.7899) (0.224,0.7779) (0.236,0.7659) (0.248,0.7539) (0.26,0.742) (0.273,0.7301) (0.285,0.7182) (0.297,0.7063) (0.309,0.6945) (0.321,0.6828) (0.334,0.6711) (0.346,0.6595) (0.358,0.648) (0.37,0.6366) (0.382,0.6254) (0.395,0.6143) (0.407,0.6035) (0.419,0.593) (0.431,0.583) (0.443,0.5735) (0.456,0.565) (0.468,0.5576) (0.48,0.5521) (0.49,0.5492) (0.496,0.5483)}; \draw[blue,very thick] plot coordinates {(0.004,0.004) (0.016,0.016) (0.028,0.0281) (0.041,0.0402) (0.053,0.0522) (0.065,0.0643) (0.077,0.0763) (0.089,0.0884) (0.102,0.1004) (0.114,0.1125) (0.126,0.1245) (0.138,0.1365) (0.15,0.1485) (0.163,0.1605) (0.175,0.1725) (0.187,0.1845) (0.199,0.1965) (0.211,0.2085) (0.224,0.2204) (0.236,0.2323) (0.248,0.2442) (0.26,0.2561) (0.273,0.268) (0.285,0.2798) (0.297,0.2916) (0.309,0.3034) (0.321,0.3151) (0.334,0.3267) (0.346,0.3383) (0.358,0.3498) (0.37,0.3612) (0.382,0.3724) (0.395,0.3835) (0.407,0.3944) (0.419,0.4049) (0.431,0.415) (0.443,0.4246) (0.456,0.4333) (0.468,0.4407) (0.48,0.4465) (0.49,0.4496) (0.496,0.4508)};
+\draw[magenta,thick,dashed] plot coordinates {(0.004,0.9974) (0.016,0.9896) (0.028,0.9819) (0.041,0.9742) (0.053,0.9667) (0.065,0.9592) (0.077,0.9518) (0.089,0.9444) (0.102,0.9372) (0.114,0.9301) (0.126,0.923) (0.138,0.9161) (0.15,0.9093) (0.163,0.9026) (0.175,0.896) (0.187,0.8895) (0.199,0.8832) (0.211,0.877) (0.224,0.8709) (0.236,0.865) (0.248,0.8593) (0.26,0.8537) (0.273,0.8483) (0.285,0.8431) (0.297,0.8381) (0.309,0.8333) (0.321,0.8287) (0.334,0.8243) (0.346,0.8201) (0.358,0.8162) (0.37,0.8126) (0.382,0.8092) (0.395,0.8061) (0.407,0.8033) (0.419,0.8008) (0.431,0.7987) (0.443,0.7968) (0.456,0.7953) (0.468,0.7941) (0.48,0.7933) (0.49,0.7929) (0.496,0.7928)}; \draw[blue,thick,dashed] plot coordinates {(0.004,0.0022) (0.016,0.009) (0.028,0.0157) (0.041,0.0225) (0.053,0.0293) (0.065,0.0361) (0.077,0.0429) (0.089,0.0497) (0.102,0.0565) (0.114,0.0632) (0.126,0.07) (0.138,0.0767) (0.15,0.0833) (0.163,0.09) (0.175,0.0966) (0.187,0.1031) (0.199,0.1095) (0.211,0.1159) (0.224,0.1222) (0.236,0.1284) (0.248,0.1345) (0.26,0.1405) (0.273,0.1464) (0.285,0.1521) (0.297,0.1577) (0.309,0.1631) (0.321,0.1684) (0.334,0.1734) (0.346,0.1783) (0.358,0.183) (0.37,0.1874) (0.382,0.1916) (0.395,0.1956) (0.407,0.1993) (0.419,0.2027) (0.431,0.2057) (0.443,0.2085) (0.456,0.211) (0.468,0.2131) (0.48,0.2149) (0.49,0.2162) (0.496,0.2171)};
+\node[magenta] at (.25,1.02) {fast}; \node[blue] at (.13,.45) {slow};
+\end{tikzpicture}
+\end{center}
+
+On the left there are only a few atoms in the second state. The fast speed is the Fermi speed of the first state, and the slow speed tends to 0. On the right the populations are almost equal, and the 2 speeds are those of the density and of the spin. For $\gamma=1$ the fast speed decreases when $p_2$ increases, because the atoms have more freedom. For $\gamma=10$ it depends much less on $p_2$.
+
+The 2 curves do not meet. This is a case of the following theorem, which holds for every number of states.
+
+\begin{thm}\label{first}
+For all populations $p_1>\ldots>p_\kappa>0$ and for every coupling we have $v_1>v_j$, for all $j\geq2$. Moreover $v_1\xi_1(x)-\eta_1(x)\geq2(Q_1-x)$ for $0\leq x\leq Q_1$.
+\end{thm}
+
+\begin{proof}
+(1) Let $V$ be the maximum of $\eta_1/\xi_1$ on $[-Q_1,Q_1]$, and let $g=V\xi-\eta$. Then $g_1\geq0$ on this interval, and $g_1$ is not 0 everywhere. For $j\geq2$ the functions $g_j$ satisfy the equations from the proof of Lemma~\ref{pos}, with the source $s*g_1^{in}$ on the level 2. These equations have positive kernels, so $g_j>0$ everywhere. In particular $g_j(Q_j)>0$, which means $V>v_j$. It remains to prove that $V=v_1$.
+
+(2) We compare the values of $g$ at 2 points which are symmetric with respect to a point $x$ with $0<x<Q_1$. For $t>0$ let
+\[
+ h_j(t)=g_j^{in}(x-t)-g_j^{in}(x+t) .
+\]
+Let $C_j$ be the set of all $t>0$ such that both points $x\pm t$ are in $[-Q_j,Q_j]$, and $D_j$ the set where this holds only for $x-t$. Since $x>0$, it cannot hold only for $x+t$. So $h_j=0$ outside of $C_j\cup D_j$, and $h_j=g_j(x-t)\geq0$ on $D_j$. We subtract the equations for $g$ at the 2 points. The source on the first level is $V-2x$, and its difference is $4t$. A kernel $K(x-y)$ becomes $K(t-r)-K(t+r)$ for $t,r>0$, because $K$ is even. We denote by $T^-$ the operator given by these new kernels. If $h_C$ and $h_D$ are the restrictions of $h$, we get
+\[
+ h_C=4t\,e_1+T^-h_C+T^-h_D\quad\hbox{on }C .
+\]
+
+(3) The sets $C_j$ are intervals $(0,b_j)$ with $b_j=\max(Q_j-x,0)$. So the operator $T^-$ on $C$ is the operator $T$ for the edges $b_j$, acting on odd functions, and $1-T^-$ is invertible there. Let $\phi\geq0$ be a function on $C_1$, and let $f$ be the solution of $f=\phi e_1+T^-f$, with the integrals over $C$. By the proof of Lemma~\ref{pos}, on the half-line and for the edges $b_j$, we have $f\geq0$ everywhere, on $C$ and also outside of $C$, and $f_1\geq\phi$ on $C_1$. Since $T^-$ is symmetric,
+\[
+ \langle\phi,h_1\rangle_{C_1}=\langle f,4t\,e_1\rangle_C+\langle f,T^-h_D\rangle_C\geq\langle\phi,4t\rangle_{C_1}+\langle T^-f,h_D\rangle_D\geq\langle\phi,4t\rangle_{C_1} .
+\]
+In the last step $T^-f=f$ on $D$, because the source $\phi$ is 0 there, and both functions are $\geq0$. This holds for every $\phi$, so $h_1(t)\geq4t$ on $C_1$.
+
+(4) We have obtained $g_1(x-t)-g_1(x+t)\geq4t$. When $t\to0$ this gives $g_1'(x)\leq-2$ for $0<x<Q_1$. So $g_1$ is strictly decreasing on $[0,Q_1]$. It vanishes at some point of this interval, by the definition of $V$, and it is $\geq0$. So it vanishes at $Q_1$, and this means $V=v_1$. By integration we get the last statement.
+\end{proof}
+
+The idea in this proof is that a source on the first level always has a positive effect, on all the levels. For the sources on the other levels this is not true. There is a consequence for the pressure when $\kappa=2$. We have $v_1^2-v_2^2=2(w_{21}-w_{22})\,\partial P/\partial M_2$, and $w_{22}-w_{21}$ has the sign of $\det Z$, which is positive by continuity, starting from small edges. So for $\kappa=2$ and at fixed density the pressure is strictly decreasing in $p_2$.
+
+\subsection*{The other sounds}
+
+One could expect that $v_1>v_2>\ldots>v_\kappa$. This is true for very weak repulsion and different populations, and it holds in the picture in the introduction. But it is false in general.
+
+\begin{prop}\label{cross}
+Let $\kappa=3$, $Q_1=c$ and $Q_3=8c$. Then $v_2>v_3$ for $Q_2=3.5c$, and $v_2<v_3$ for $Q_2=5c$. So there is a value of $Q_2$ between them for which $v_2=v_3$.
+\end{prop}
+
+\begin{proof}
+This is a computer proof, with the program \texttt{certificate.py}. We take $c=1$ and we divide the intervals into pieces of length $\frac14$, with a quadrature rule with 28 points on each piece. The points, the weights and the approximate solution $y$ are rational numbers, and all the inequalities below are verified with integers.
+
+On $[-1,1]$ the rule integrates the monomials up to the degree 55 with an error below $10^{-30}$. Let $F$ be the function obtained by inserting $y$ into the equation, with sums instead of integrals. It is analytic, and in the discs of radius $\frac25$ around the centers of the pieces its product with the kernels is bounded by $10^4$. By Taylor's formula $F$ satisfies the exact equation up to an error below $10^{-21}$. By Lemma~\ref{inv} we have $1-T\geq\frac19$ for $\kappa=3$, because the inverse of $1-tN$ has norm at most 3, where $N$ is the shift of the 3 levels. The total length of the intervals is at most 28, so $F$ differs from the solution by less than $10^{-18}$. We do this for $\xi$ and for $\eta$, and we divide their values at the edges. For $Q_2=3.5$ this gives
+\[
+ 0.81132020<v_2<0.81132021 ,\qquad 0.81059534<v_3<0.81059535 ,
+\]
+and for $Q_2=5$ it gives
+\[
+ 0.81146893<v_2<0.81146894 ,\qquad 0.81177150<v_3<0.81177151 .
+\]
+The last statement follows by continuity.
+\end{proof}
+
+In this example $\gamma=1.997$, and the populations are almost equal. For $Q_2=5c$ we find numerically that $(p_1-p_2)/n$ is $3.8\cdot10^{-5}$ and that $(p_2-p_3)/n$ is $2.3\cdot10^{-9}$. We searched for other examples with the program \texttt{order.py}, with 1000 random choices of the edges and 2 to 7 states. There were 3 cases with a wrong order, and in each of them 3 of the populations were almost equal. So one needs very special populations.
+
+When $v_2=v_3$, the 2 sounds are still different, with different edges and different compositions, and Theorem~\ref{rebuild} finds both of them. But then all the combinations of the 2 sounds move with the same speed, and one of them does not change the density.
+
+\section{Equal populations again}
+
+From now on we write $\beta=2\pi/\kappa c$. When all the populations are equal, the edges of the spin levels are infinite, and there is one equation on the first level, with a kernel which we will describe in Section 8. Let $[-Q,Q]$ be the interval on this level, and let $\xi$ and $\eta$ be the solutions with the sources $1$ and $2x$. The speed of the density sound is $v_c=\eta(Q)/\xi(Q)$. On the spin levels we have $f_j=L_j*f_1^{in}$ for $f=\xi,\eta$ and $j\geq2$, where
+\[
+ L_j(x)=\frac1{\kappa c}\cdot\frac{\sin\alpha_j}{\cosh\beta x-\cos\alpha_j} ,\qquad\alpha_j=\frac{(j-1)\pi}\kappa .
+\]
+So all the functions $\xi_j$ and $\eta_j$ with $j\geq2$ decrease as $e^{-\beta x}$. The quotient of $\eta_j$ and $\xi_j$ tends to a number which does not depend on $j$, and this is the speed of the $\kappa-1$ spin sounds~\cite{JHG,TO},
+\[
+ v_s=\frac{\int_{-Q}^Qe^{\beta x}\eta(x)\,dx}{\int_{-Q}^Qe^{\beta x}\xi(x)\,dx} .
+\]
+In~\cite{TO} we proved a relation between $v_c$ and $v_s$, by a computation with dressed hyperbolic functions. Here is a shorter proof, with the derivatives with respect to the edge.
+
+\begin{prop}\label{balanced}
+For equal populations and $\kappa\geq2$ we have $v_c^2-v_s^2=\frac{\kappa c}\pi\cdot\frac{d(nv_s)}{dn}$, in the units $\hbar=2m=1$.
+\end{prop}
+
+\begin{proof}
+Only the edges $\pm Q$ are finite, so the formulas in the proof of Proposition~\ref{dq} contain only 2 terms. They give
+\[
+ \frac{\partial\eta}{\partial Q}=-v_c\,\xi' ,\qquad v_c\,\frac{\partial\xi}{\partial Q}=2\xi-\eta' ,\qquad \frac{dn}{dQ}=\frac{2n}{v_c} .
+\]
+Let $A$ and $B$ be the integrals of $e^{\beta x}\xi$ and of $e^{\beta x}\eta$ over $[-Q,Q]$. We differentiate them with respect to $Q$, and we integrate by parts. Since $\eta(Q)=v_c\xi(Q)$, the terms at the end points cancel, and we obtain
+\[
+ v_c\,\frac{dA}{dQ}=2A+\beta B ,\qquad \frac{dB}{dQ}=\beta v_cA .
+\]
+For the quotient $v_s=B/A$ this gives $v_c\,dv_s/dQ=\beta(v_c^2-v_s^2)-2v_s$. Now
+\[
+ \frac{d(nv_s)}{dn}=v_s+\frac{v_c}2\cdot\frac{dv_s}{dQ}=\frac\beta2(v_c^2-v_s^2) ,
+\]
+and $2/\beta=\kappa c/\pi$, as desired.
+\end{proof}
+
+How is this related to the law for different populations? Suppose that the populations are almost equal, $p_a=\frac n\kappa+x_a$ with $\sum x_a=0$, and that they tend to be equal along a line, so that $x_a=ry_a$ with fixed numbers $y_1>\ldots>y_\kappa$ and $r\to0$. Then the edges of the spin levels are large, and the differences of the populations are the integrals of the tails $\rho_j^{out}$. We expect that they decrease as $A(n)e^{-\beta Q_j}$, up to constants, and that
+\[
+ Q_j\simeq\frac1\beta\left(\log A(n)-\log\delta_j(x)\right) ,
+\]
+where the function $\delta_j(x)$ of the differences is homogeneous of degree 1. The restriction to a line is important. For instance for $\kappa=3$ and $Q_2=N$, $Q_3=4N$ with $N\to\infty$, the difference $p_2-p_3$ is at most a constant times $e^{-3\pi N/c}$, which is much smaller than $e^{-\beta Q_3}$. By symmetry the energy is $E\simeq E_0(n)+\frac\pi2v_s\sum x_a^2$, because the speed of the spin sounds determines the susceptibility, see~\cite{JHG}. Let us insert these 2 formulas into the equation from Section 4 for $Q_j$, that is
+\[
+ 2\left(\sum_ap_a\frac{\partial Q_j}{\partial p_a}\right)\left(\sum_a\frac{\partial Q_j}{\partial\mu_a}\right)=1 .
+\]
+The first factor is $\frac1\beta(nA'/A-1)$, and it must be equal to $v_s/2$. When we invert the matrix of the second derivatives of $E$, the leading term of the second factor is $\frac1{\beta E_0''}\left(\frac{A'}A+\frac{v_s'}{v_s}\right)$. We replace $A'/A$ by $\frac1n(1+\frac{\beta v_s}2)$ and $E_0''$ by $v_c^2/2n$, and we get
+\[
+ v_c^2=v_s^2+\frac2\beta(v_s+nv_s') .
+\]
+This is the law of Proposition~\ref{balanced}. So the law for lithium is, at a formal level, the limit of the equation of Hamilton and Jacobi for the edges. Its coefficient $\kappa c/\pi=2/\beta$ is twice the length over which the spin rapidities decay. In the usual units it becomes $\kappa g/2\pi\hbar$. This computation is not a second proof, because we did not prove the 2 expansions, and we did not control the errors after differentiation.
+
+The program \texttt{limits.py} tests the proposition, with an error below $10^{-7}$, and also the behavior of the edges. For $\kappa=2$ and $n=c$ the derivative of $Q_2$ with respect to $\log(p_1-p_2)$ should be close to $-c/\pi=-0.3183c$, and the derivative with respect to $n$ should be close to $1.7385$. For $p_1-p_2=10^{-2}c$ we find $-0.3183$ and $1.7338$, and for $10^{-5}c$ we find $-0.3180$ and $1.7370$. The convergence is slow, with logarithmic corrections, as usual in systems with this symmetry.
+
+\section{Weak and strong repulsion}
+
+What are the $\kappa$ sounds in the extreme cases? The third formula of Proposition~\ref{dq} gives $2n=\frac1\pi\sum_jv_jZ_{1j}^2$. So the numbers
+\[
+ s_j=\frac{v_jZ_{1j}^2}{2\pi n}
+\]
+are positive and their sum is 1. We call $s_j$ the share of the sound $j$. In Section 11 we will see its meaning for the response of the gas to light.
+
+\begin{prop}\label{weak}
+When $c\to0$ and the populations $p_1>\ldots>p_\kappa>0$ are fixed, we have $Q_j\to\pi p_j$, $v_j\to2\pi p_j$ and $s_j\to p_j/n$.
+\end{prop}
+
+\begin{proof}
+It is enough to consider sequences $c\to0$ such that every $Q_j$ has a limit $q_j\in[0,\infty]$. We use the operator $A$ and the norm from the proof of Lemma~\ref{pos}. When $c\to0$, the convolutions with $a_1,s,J$ converge to the multiplications by $1,\frac12,\frac12$, on every integrable function, and the bound for the norm of $A$ does not depend on $c$. So $\xi-e_1$ converges in this norm to the solution of a linear system at every point $x$. If $|x|<q_i$ for $i\leq d$ but not for $i=d+1$, then the solution is $\xi_j=d+1-j$ for $j\leq d$, and $\xi_j^{in}=0$ on the higher levels. When we integrate, we find
+\[
+ M_j\to\frac1\pi\sum_{l=j}^\kappa\min(q_1,\ldots,q_l) .
+\]
+So $\min(q_1,\ldots,q_j)=\pi p_j$ for every $j$, and since the populations are different we get $q_j=\pi p_j$.
+
+Now we look near the edge $Q_j$ and write $x=Q_j+cz$. In the variable $z$ the kernels are the ones with $c=1$. In the limit the levels before $j$ are full, the level $j$ is the half-line $z<0$, and the later levels are empty. We use the same norm with the additional weight $R/(R^2+z^2)$. If $R$ is large, then the convolutions with the 3 kernels multiply this weight by at most $1+\varepsilon$, $\frac12+\varepsilon$ and $\frac12+\varepsilon$, so the operator is still a contraction, uniformly in $c$. The source for $\eta$ is $2Q_j+2cz$ on the first interval. It is bounded, and it converges to $2q_j$ times the source for $\xi$. The values at $z=0$ are given by one more convolution, with kernels which are bounded by a multiple of the weight, so they converge too. We get $\xi_j(Q_j)\to b_j$ and $\eta_j(Q_j)\to2q_jb_j$, where $b_j$ is a number which depends only on $j$. It is positive, because the limit system is positive and the levels before $j$ are full. This gives $v_j\to2q_j=2\pi p_j$. The formula $2n=\frac1\pi\sum v_jZ_{1j}^2$ becomes $\sum_jp_j=\sum_jp_jb_j^2$ in the limit. This holds for all the populations, so $b_j=1$, and $s_j\to p_j/n$.
+\end{proof}
+
+The next term is more regular than one could think. At the first order the energy is $E=\frac{\pi^2}3\sum p_a^3+2c\sum_{a<b}p_ap_b$, see~\cite{GMW}. If the flows do not change at the first order, then the squares of the speeds are the eigenvalues of a matrix with the diagonal $4\pi^2p_a^2$ and with the other entries $4cp_a$. For different populations the eigenvalues change only at the second order. So we expect that $v_j=2\pi p_j+O(c^2)$. This agrees with \texttt{limits.py}. For equal populations the situation is different, and there $v_c-v_s$ is proportional to $c$.
+
+The table contains the speeds divided by $2\pi n$, the share and the composition of the sounds, for 3 populations with the ratios $5:3:2$.
+
+For weak repulsion each sound moves mainly one population. In the second sound the first population moves in the opposite direction, and in the third sound the first 2 do this. For strong repulsion the first sound changes all the populations in proportion to their size, so it is almost a pure density sound. The other ones exchange atoms between the states and almost do not change the density. This is why their normalized changes are large.
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+$\gamma$&sound&$v_j/2\pi n$&share&changes $p_1^{(j)},p_2^{(j)},p_3^{(j)}$\\\hline
+$0.2$&1&$0.5005$&$0.558$&$0.944,\ 0.037,\ 0.019$\\
+&2&$0.3002$&$0.301$&$-0.067,\ 0.992,\ 0.076$\\
+&3&$0.1988$&$0.141$&$-0.050,\ -0.134,\ 1.184$\\\hline
+$1$&1&$0.5149$&$0.769$&$0.769,\ 0.148,\ 0.083$\\
+&2&$0.2983$&$0.194$&$-0.416,\ 1.121,\ 0.295$\\
+&3&$0.1821$&$0.037$&$-0.275,\ -0.842,\ 2.117$\\\hline
+$5$&1&$0.6597$&$0.985$&$0.552,\ 0.273,\ 0.175$\\
+&2&$0.2254$&$0.014$&$-3.014,\ 2.873,\ 1.141$\\
+&3&$0.1158$&$0.002$&$-1.600,\ -5.105,\ 7.705$\\\hline
+$50$&1&$0.9405$&$>0.999$&$0.501,\ 0.299,\ 0.199$\\
+&2&$0.0456$&$<0.001$&$-34.68,\ 25.33,\ 10.34$\\
+&3&$0.0223$&$<0.001$&$-18.26,\ -53.98,\ 73.24$\\\hline
+\end{tabular}
+\end{center}
+
+The limit of strong repulsion can be described exactly. When $n\to0$ at fixed $c$, the interval $[-Q_1,Q_1]$ becomes very small and the other ones do not. Let $T'$ be the operator $T$ on the levels $2,\ldots,\kappa$ only, and let $\sigma$ and $\varphi$ be the families obtained by dressing with $T'$ from the functions $a_1$ and $-a_1'$ on the level 2.
+
+\begin{prop}\label{strong}
+When $Q_1\to0$ and $Q_2,\ldots,Q_\kappa$ are fixed, the ratios of the populations have limits, and we have
+\[
+ \frac{v_1}{2\pi n}\to1 ,\qquad \frac{v_j}{n^2}\to\frac{2\pi^2}3\cdot\frac{\varphi_j(Q_j)}{\sigma_j(Q_j)}\quad(j\geq2) .
+\]
+The last fraction is of the order of $1/c$, and it is the speed of a spin wave in the magnetic chain of Sutherland, in suitable units.
+\end{prop}
+
+\begin{proof}
+On $[-Q_1,Q_1]$ the function $\xi_1$ tends to 1, because the other levels have finite fixed edges and are small, and $\eta_1(x)=2x(1+o(1))$. So $\pi n=Q_1(1+o(1))$ and $v_1=2Q_1(1+o(1))$. On the level 2 the source is $a_1*\xi_1^{in}$, which is $2Q_1a_1(1+o(1))$. For $\eta$ the function $\eta_1$ is odd, and Taylor's formula for $a_1$ gives the source
+\[
+ \int_{-Q_1}^{Q_1}a_1(x-y)\,2y\,dy=-\frac43Q_1^3\,a_1'(x)\,(1+o(1)) .
+\]
+So $\xi_j=2Q_1\sigma_j(1+o(1))$ and $\eta_j=\frac43Q_1^3\varphi_j(1+o(1))$ for $j\geq2$. The quotient at $Q_j$ is $\frac23Q_1^2\varphi_j/\sigma_j$, and $Q_1^2=\pi^2n^2(1+o(1))$. The ratios $M_j/n$ tend to $\int\sigma_j$ over $[-Q_j,Q_j]$.
+\end{proof}
+
+So for strong repulsion the atoms are arranged in a fixed order, and the spins form a chain. This picture is well known for equal populations, see~\cite{GBL}. In between, for a moderate repulsion, all the sounds are mixed, and there we have only the general law.
+
+\section{From fermions to bosons}
+
+In the rest of the paper the populations are equal, $p_a=n/\kappa$. The spin levels are full and they can be eliminated. As explained in~\cite{TO}, what remains is one equation on the first level, with the kernel
+\[
+ \widehat R_\kappa(\omega)=\frac{t-t^\kappa}{1-t^\kappa} ,\qquad t=e^{-c|\omega|} .
+\]
+The distribution of the rapidities satisfies $\rho=\frac1{2\pi}+R_\kappa*\rho^{in}$ on $[-Q,Q]$. For $\kappa=1$ we have $R_1=0$ and free fermions. For $\kappa\to\infty$ the function $\widehat R_\kappa$ tends to $t$, which gives the kernel $R_\infty=a_2$ of Lieb and Liniger~\cite{LL} for bosons. We want to compare these kernels.
+
+\begin{lem}\label{ker}
+For $1\leq\kappa<\lambda\leq\infty$ the function $R_\lambda-R_\kappa$ is positive, even, and strictly decreasing on $[0,\infty)$. The number
+\[
+ r_\kappa=\frac2c\int_0^1\frac{t^{\kappa-1}(1-t)}{1-t^\kappa}\,dt=\frac2c\left(\frac{\zeta(2)}{\kappa^2}-\frac{\zeta(3)}{\kappa^3}+O(\kappa^{-4})\right)
+\]
+is the value of $2\pi(R_\infty-R_\kappa)$ at $0$.
+\end{lem}
+
+\begin{proof}
+Let $y=c|\omega|/2$. A computation gives
+\[
+ \widehat R_{\kappa+1}-\widehat R_\kappa=e^{-y}\cdot\frac{\sinh y}{\sinh\kappa y}\cdot\frac{\sinh y}{\sinh(\kappa+1)y} ,\qquad
+ \widehat R_\infty-\widehat R_\kappa=e^{-(\kappa+1)y}\cdot\frac{\sinh y}{\sinh\kappa y} .
+\]
+The exponentials are the Fourier transforms of Cauchy densities. For $\kappa\geq2$ the quotient $\sinh y/\sinh\kappa y$ is the transform of
+\[
+ \frac1{\kappa c}\cdot\frac{\sin(\pi/\kappa)}{\cosh(2\pi x/\kappa c)+\cos(\pi/\kappa)} ,
+\]
+and for $\kappa=1$ it is 1, the transform of a point mass. All these functions are positive, even and strictly decreasing on $[0,\infty)$, and these properties are preserved by convolution. For $\kappa<\lambda<\infty$ we add the differences between neighbors. The value at 0 is
+\[
+ \frac1\pi\int_0^\infty\frac{t^\kappa(1-t)}{1-t^\kappa}\,d\omega=\frac1{\pi c}\int_0^1\frac{t^{\kappa-1}(1-t)}{1-t^\kappa}\,dt .
+\]
+With $t=e^{-s/\kappa}$ the last integral is $\frac1\kappa\int_0^\infty(1-e^{-s/\kappa})\,\frac{e^{-s}}{1-e^{-s}}\,ds$, and the expansion of the first factor gives $\zeta(2)\kappa^{-2}-\zeta(3)\kappa^{-3}+O(\kappa^{-4})$.
+\end{proof}
+
+We have $r_1=2/c$, $r_2=2(1-\log2)/c$, and in general $r_\kappa=\frac2c(1-Z_\kappa)$, where $Z_\kappa=-\frac1\kappa(\psi(\frac1\kappa)+C)$ is the number which appears in the expansion of the energy for strong repulsion in~\cite{GMW}, with the digamma function $\psi$ and with Euler's constant $C$. In units of $1/c$ the values for $\kappa=1,\ldots,6$ are $2$, $0.6137$, $0.2968$, $0.1749$, $0.1153$ and $0.0817$.
+
+Let us recall how the thermodynamics is obtained. For $\mu>0$ let $\varepsilon$ be the dressed energy, and let $f=\max(-\varepsilon,0)$. Then $f$ satisfies the equation
+\[
+ f=\left(\mu-k^2+R_\kappa*f\right)_+ ,
+\]
+where $x_+=\max(x,0)$. The pressure is $P_\kappa(\mu)=\frac1{2\pi}\int f$, and the density is $dP_\kappa/d\mu$. By Proposition~\ref{dq}, both of them are strictly increasing in $Q$, from 0 to $\infty$. We write $P_B$ for the bosons, with the kernel $R_\infty$.
+
+\begin{lem}\label{mon}
+For every $\mu>0$ this equation has exactly one bounded solution $f$. It is even and decreasing in $|k|$, so it is supported on an interval $[-Q,Q]$. If $R\leq R'$ are $2$ of the kernels above and $\mu\leq\mu'$, then $f\leq f'$. More generally, every bounded function $g\geq0$ with $g\geq(\mu-k^2+R*g)_+$ satisfies $g\geq f$.
+\end{lem}
+
+\begin{proof}
+First we find a function $g$ as in the last statement. Let $b$ be the integral of $R$ over $[-N,N]$, let $a=\mu/(1-b)$, and take $g=a$ on $[-N,N]$ and $g=0$ elsewhere. On this interval $\mu-k^2+R*g\leq\mu+ab=a$. Outside of it $R*g\leq a/2$, because $R$ is even and its integral is at most 1. Since $R\leq R_\infty$ we have $a=O(N)$, so for large $N$ we have $N^2\geq\mu+a/2$, and $g$ satisfies the inequality.
+
+Let $f_0=0$ and $f_{i+1}=(\mu-k^2+R*f_i)_+$. Since $R\geq0$, this sequence is increasing, and by induction $f_i\leq g$ for every $g$ as in the statement. So it converges to the smallest solution $f$. All the $f_i$ are even and decreasing in $|k|$, because $R$ has this property. If $\tilde f$ is another bounded solution, then it has compact support, in some interval $[-N,N]$, and there $0\leq\tilde f-f\leq R*(\tilde f-f)$. The integral of $R$ over an interval of length $2N$ is at most a number smaller than 1, so $\tilde f=f$. Finally, the solution $f'$ for $R',\mu'$ satisfies the condition on $g$.
+\end{proof}
+
+Now we can prove Theorem~\ref{C}. We pass to the energy per atom $e(l)$, with $l=1/n$. Let $\mu(P)$ be the inverse function of the pressure. Its derivative is $1/n$, so it is concave, and $e=\mu-Pl$ gives
+\[
+ e(l)=\max_{P>0}\left(\mu(P)-Pl\right) .
+\]
+
+\begin{thm}\label{room}
+For every $\kappa\geq1$, $l>0$ and $c>0$ we have $e_B(l)<e_{\kappa+1}(l)<e_\kappa(l)$. For $l>r_\kappa$ we have
+\[
+ e_\kappa(l)<e_B(l-r_\kappa) .
+\]
+At the same pressure $\mu_\lambda(P)<\mu_\kappa(P)<\mu_\lambda(P)+(r_\kappa-r_\lambda)P$ for $\kappa<\lambda\leq\infty$, where $r_\infty=0$ and $\mu_\infty=\mu_B$.
+\end{thm}
+
+\begin{proof}
+By the 2 lemmas $P_\kappa(\mu)<P_\lambda(\mu)$ for every $\mu>0$. The inequality is strict, because the kernels are strictly different. So $\mu_\lambda(P)<\mu_\kappa(P)$, and the formula for $e(l)$ gives the first statement, because the maximum is attained.
+
+For the upper bound let $f$ be the solution for $\kappa$ and $\mu$, and let $r=r_\kappa-r_\lambda$. By Lemma~\ref{ker} we have
+\[
+ (R_\lambda-R_\kappa)*f\leq\frac r{2\pi}\int f=rP_\kappa(\mu) ,
+\]
+and hence $f\geq(\mu-rP_\kappa(\mu)-k^2+R_\lambda*f)_+$. By Lemma~\ref{mon} the function $f$ is larger than the solution for $\lambda$ with the chemical potential $\mu-rP_\kappa(\mu)$. If this number is not positive, there is nothing to prove. So $P_\kappa(\mu)\geq P_\lambda(\mu-rP_\kappa(\mu))$, and this means $\mu_\kappa(P)\leq\mu_\lambda(P)+rP$. The inequality is strict because $R_\lambda-R_\kappa$ is strictly decreasing. For $\lambda=\infty$ we get
+\[
+ e_\kappa(l)=\max_P\left(\mu_\kappa(P)-Pl\right)<\max_P\left(\mu_B(P)-P(l-r_\kappa)\right)=e_B(l-r_\kappa) ,
+\]
+and the theorem is proved.
+\end{proof}
+
+For $\kappa=1$ we have $e_1(l)=\pi^2/3l^2$. The upper bound gives $e_B(l)>\pi^2/3(l+r_1)^2$ with $r_1=2/c$, which is the well known inequality
+\[
+ e_B(l)>\frac{\pi^2}{3l^2}\left(\frac\gamma{\gamma+2}\right)^2 ,\qquad\gamma=cl ,
+\]
+see~\cite{ARSb}. For strong repulsion bosons behave as hard rods with the negative length $-2/c$, see~\cite{ABK}. In the same way, Theorem~\ref{room} says that a fermion with $\kappa$ states is at most a boson with an additional length $r_\kappa$. When $\kappa$ increases, this length decreases as $\kappa^{-2}$. How sharp is the bound? The next table contains the position of $e_\kappa(l)$ between the 2 bounds, which are 0 and 1.
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+$\gamma$&$\kappa=1$&$\kappa=2$&$\kappa=3$&$\kappa=6$&$\kappa=10$\\\hline
+$1$&$-$&$0.459$&$0.780$&$0.948$&$0.981$\\\hline
+$3$&$0.440$&$0.892$&$0.954$&$0.988$&$0.996$\\\hline
+$10$&$0.939$&$0.986$&$0.994$&$0.998$&$0.999$\\\hline
+$50$&$0.998$&$0.999$&$1.000$&$1.000$&$1.000$\\\hline
+\end{tabular}
+\end{center}
+
+These numbers come from the program \texttt{bosons.py}. In the first line there is no upper bound for $\kappa=1$, because there $l<r_1$. In most cases the energy is much closer to the upper bound. For $\gamma=3$ this is so already for 2 states.
+
+\section{The same pressure}
+
+Consider 2 gases at the same pressure, for instance in the 2 halves of a tube which is divided by a movable wall. The last statement of Theorem~\ref{room} is about an average. Indeed $d\mu/dP=1/n$, so the mean value of $1/n_\kappa-1/n_\lambda$ over the pressures from 0 to $P$ is between 0 and $r_\kappa-r_\lambda$. Now we prove this at each pressure, and we compare also the speeds.
+
+\begin{thm}\label{pressure}
+Let $1\leq\kappa<\lambda\leq\infty$, where $\lambda=\infty$ means bosons. For the densities and the speeds of the density sound, at the same pressure $P$, we have
+\[
+ 0<\frac1{n_\kappa}-\frac1{n_\lambda}<r_\kappa-r_\lambda ,\qquad n_\kappa v_\kappa<n_\lambda v_\lambda .
+\]
+Moreover $1/n_\kappa-1/n_\lambda$ is a strictly decreasing function of $P$.
+\end{thm}
+
+For the proof we connect the 2 gases by the kernels $R=(1-t)R_\kappa+tR_\lambda$, with $0\leq t\leq1$. On $[-Q,Q]$ the norm of the operator $K$ with the kernel $R$ is smaller than 1, by comparison with bosons. Let $f$ and $u$ be the solutions of the equation with the sources $1$ and $2x$. They depend on $Q$ and $t$. The function $u$ is odd, and it is positive for $x>0$. The formulas of Proposition~\ref{dq} hold for every even kernel, so with $v=u(Q)/f(Q)$ we have $2\pi n=u(Q)f(Q)$ and
+\[
+ \frac{\partial P}{\partial Q}=\frac{u(Q)^2}{2\pi}=nv .
+\]
+So the impedance is the derivative of the pressure with respect to the edge. We need to know how the shape of $u$ changes with $Q$. We write $L=L(Q)=u(Q)$ and
+\[
+ U(Q,h)=\frac{u(Q-h)}{u(Q)}\quad(0\leq h\leq Q) .
+\]
+This is the profile of $u$, seen from the edge.
+
+\begin{lem}\label{profile}
+If $(1/L)''>0$ for all $Q>0$, then $\partial U/\partial Q>0$ for $0<h<Q$.
+\end{lem}
+
+\begin{proof}
+Let $\rho$ be the value of the resolvent $(1-K)^{-1}K$ at the point $(Q,-Q)$. The formulas from the proof of Proposition~\ref{dq} give
+\[
+ u_Q=-vf_x ,\qquad u_x=2f-vf_Q ,\qquad\frac{L'}L=\frac2v-2\rho ,\qquad v'=2-4\rho v ,
+\]
+where the indices are partial derivatives. From the first 2 formulas we get $u_{QQ}-u_{xx}=-(v'+2)f_x=\frac{v'+2}vu_Q$, and from the other 2 formulas $\frac{v'+2}v=\frac{2L'}L$. We insert $u(Q-h)=L(Q)U(Q,h)$, and after simplification this becomes
+\[
+ U_{QQ}+2U_{Qh}=WU ,\qquad W=L\left(\frac1L\right)'' .
+\]
+On the lines where $h-2Q$ is constant this is an ordinary differential equation for $U_Q$. Since $U(Q,0)=1$ we have $U_Q(Q,0)=0$, and hence
+\[
+ U_Q(Q,h)=\frac12\int_0^hW(q)\,U(q,y)\,dy ,\qquad q=Q-\frac{h-y}2 .
+\]
+Here $q-y\geq Q-h>0$, so $U(q,y)>0$, and by assumption $W>0$.
+\end{proof}
+
+A similar equation was used in~\cite{GT} for the bosons, and the first formulas are in~\cite{Ri}. It remains to verify the assumption.
+
+\begin{lem}\label{convex}
+For all the kernels $R=(1-t)R_\kappa+tR_\lambda$ we have $(1/L)''>0$.
+\end{lem}
+
+\begin{proof}
+(1) We have $P=\frac1\pi\langle x,(1-K)^{-1}x\rangle$. We rescale the interval to $[-1,1]$. Then $P=\frac{Q^3}\pi\varphi$ with $\varphi=\langle x,A^{-1}x\rangle$, where $A$ is the restriction to $[-1,1]$ of the operator which multiplies the Fourier transform by
+\[
+ g=(1-t)g_\kappa+tg_\lambda ,\qquad g_\kappa=\frac{1-e^{-s}}{1-e^{-\kappa s}} ,\qquad s=\frac{c|\omega|}Q .
+\]
+We use the variable $\log Q$, and we denote by $\dot g,\ddot g,g^{(3)}$ the derivatives with respect to it. Let $B=\dot P/P$. Since $L^2=2\pi P'=2\pi BP/Q$, we have $2QL'/L=B-1+\dot B/B$, and another derivative gives
+\[
+ 4Q^2W=B^2-1+3\left(\frac{\dot B}B\right)^2-\frac{2\ddot B}B .
+\]
+So it is enough to prove that $\ddot B<\frac12B(B^2-1)$.
+
+(2) We need bounds for $g$. We have $\dot s=-s$ and $1/g_\kappa=\sum_{0\leq i<\kappa}e^{-is}$. Consider the numbers $is$ with $0\leq i<\kappa$, with probabilities proportional to $e^{-is}$, and let $h,V,T$ be the mean, the variance and the third central moment. Then $\dot g_\kappa=-hg_\kappa$, $\dot h=V-h$ and $\dot V=T-2V$. This gives
+\[
+ \frac{\ddot g_\kappa}{g_\kappa}=h^2+h-V ,\qquad-\frac{g_\kappa^{(3)}}{g_\kappa}=h^3+3h^2+h+T-3(h+1)V .
+\]
+By summing the geometric series we find $h=\alpha(s)-\alpha(\kappa s)$, and in the same way $V$ and $T$ are the differences of the functions
+\[
+ \alpha=\frac s{e^s-1} ,\qquad\frac{z^2}{\sinh^2z} ,\qquad\frac{2z^3\cosh z}{\sinh^3z} ,\qquad z=\frac s2 ,
+\]
+at $s$ and at $\kappa s$. These functions are positive, and at most $1,1,2$. For the last one this is the known inequality $z^3\cosh z\leq\sinh^3z$. So $0\leq h\leq1$, $0\leq V\leq1$ and $T\leq2$. By taking convex combinations we obtain
+\[
+ 0\leq-\dot g\leq g ,\qquad|\ddot g|\leq2g ,\qquad-g^{(3)}\leq7g .
+\]
+
+(3) These inequalities remain true for the operator $A$. Let $\langle\ \rangle$ be the mean value in the normalized vector $A^{-1/2}x$, and let $X=-A^{-1/2}\dot AA^{-1/2}$, $G=A^{-1/2}\ddot AA^{-1/2}$, $C=A^{-1/2}A^{(3)}A^{-1/2}$. So $0\leq X\leq1$, $-2\leq G\leq2$ and $-C\leq7$. By differentiating $A^{-1}$ we get
+\[
+ \frac{\dot\varphi}\varphi=\langle X\rangle ,\qquad\frac{\ddot\varphi}\varphi=\langle2X^2-G\rangle ,\qquad\frac{\varphi^{(3)}}\varphi=\langle6X^3-3(XG+GX)-C\rangle .
+\]
+Let $m=\langle X\rangle\in[0,1]$. Then $B=3+m$ and
+\[
+ \ddot B=6\langle X^3-mX^2\rangle+2m^3+Re\,\langle(3m-6X)G\rangle-\langle C\rangle .
+\]
+Since $X^3\leq X^2\leq X$, the first 2 terms are at most $6m(1-m)+2m^3\leq6m$. Also $\langle(3m-6X)^2\rangle\leq36m-27m^2$, so by the inequality of Cauchy and Schwarz the third term is at most $12\sqrt m\leq8m+\frac92$. Therefore
+\[
+ \ddot B\leq14m+\frac{23}2=\frac12B(B^2-1)-\frac12(1-2m+9m^2+m^3)<\frac12B(B^2-1) ,
+\]
+because $1-2m+9m^2>0$ and $m\geq0$. This proves that $W>0$.
+\end{proof}
+
+Now we can finish the proof. The idea is to move from one gas to the other at constant pressure, and to follow the edge.
+
+\begin{proof}[Proof of Theorem~\ref{pressure}]
+Let $D=R_\lambda-R_\kappa$. Since $P=\frac1{4\pi}\langle2x,(1-K)^{-1}2x\rangle$, at fixed $Q$ we have $\partial P/\partial t=\frac1{4\pi}\langle u,Du\rangle$. We divide by $\partial P/\partial Q=L^2/2\pi$. The function $u$ is odd, and with $x=Q-h$ we obtain
+\[
+ F=\frac{\partial P/\partial t}{\partial P/\partial Q}=\int_0^Q\int_0^Q\big(D(h-k)-D(2Q-h-k)\big)\,U(Q,h)\,U(Q,k)\,dh\,dk .
+\]
+By Lemma~\ref{ker} the bracket is positive and it increases with $Q$. The profile $U$ increases with $Q$ too, by the 2 lemmas above, and it vanishes for $h=Q$. So $\partial F/\partial Q>0$.
+
+At constant pressure the edge moves with $dQ/dt=-F$. So along this path
+\[
+ \frac d{dt}\log\frac{\partial P}{\partial Q}=\frac{\partial^2P/\partial Q\partial t-F\,\partial^2P/\partial Q^2}{\partial P/\partial Q}=\frac{\partial F}{\partial Q}>0 .
+\]
+Since $nv=\partial P/\partial Q$, the number $nv$ increases strictly with $t$. This is the inequality $n_\kappa v_\kappa<n_\lambda v_\lambda$.
+
+We have $v^2=2dP/dn$, so $\frac d{dP}\frac1n=-2/(nv)^2$. Hence $\delta(P)=1/n_\kappa-1/n_\lambda$ is strictly decreasing in $P$. By Theorem~\ref{room} its mean value over $(0,P)$ is positive and smaller than $r_\kappa-r_\lambda$, for every $P$. A decreasing function is smaller than its mean value, so $\delta(P)<r_\kappa-r_\lambda$. If $\delta$ vanished at some point, then after this point it would be negative and decreasing, and for large $P$ the mean value would be negative. So $\delta(P)>0$.
+\end{proof}
+
+There is no assumption on the coupling or on the number of states. The program \texttt{pressure.py} tests the theorem for 7 pairs of gases and for pressures between $10^{-2}c^3$ and $10^2c^3$. The quotient of $1/n_\kappa-1/n_\lambda$ by $r_\kappa-r_\lambda$ is always between $0.10$ and $0.995$.
+
+At the same pressure, the fermions have a smaller density and a smaller product $nv$. So the theorem does not say which gas has the faster sound. The answer comes from the same estimates.
+
+\begin{thm}\label{speeds}
+Let $1\leq\kappa<\lambda\leq\infty$. Then $v_\kappa>v_\lambda$ at the same pressure, and also at the same density.
+\end{thm}
+
+\begin{proof}
+(1) First we prove that for each of the 2 kernels $v$ is increasing in $Q$. With the operator $A$ of the last lemma we have $n=\frac Q{2\pi}\langle1,A^{-1}1\rangle$, where $1$ is the constant function on $[-1,1]$. Let now $\langle\ \rangle$ be the mean value in the normalized vector $A^{-1/2}1$, and let $a=\langle X\rangle\in[0,1]$. Since $dn/dQ=2n/v$, we get
+\[
+ \frac{2Q}v=1+a ,\qquad\dot a=\langle2X^2-G\rangle-a^2 .
+\]
+We have $\ddot g_\kappa/g_\kappa=h^2+h-V\geq h-1$, because $V\leq1$. So $\ddot g\geq-\dot g-g$, and hence $G\geq X-1$. With $X^2\leq X$ we obtain $\dot a\leq1+a-a^2$, and therefore
+\[
+ \frac{dv}{dQ}=\frac{2(1+a-\dot a)}{(1+a)^2}\geq\frac{2a^2}{(1+a)^2}\geq0 .
+\]
+
+(2) Now we compare the 2 gases with the same edge $Q$. We have $v'=2-4\rho v$, where $\rho$ is the value of the resolvent $\sum_{i\geq1}K^i$ at $(Q,-Q)$. This value is strictly larger for the larger kernel, so $\rho_\lambda>\rho_\kappa$. For the difference $w=v_\kappa-v_\lambda$ we get
+\[
+ w'+4\rho_\kappa w=4(\rho_\lambda-\rho_\kappa)\,v_\lambda>0 .
+\]
+Since $w=0$ for $Q=0$, we have $w>0$ for all $Q>0$.
+
+(3) At the same $Q$, the density and the pressure are both larger for the larger kernel. So at the same density, or at the same pressure, the edge of the gas with $\lambda$ states is smaller than the edge of the other gas. By (1) and (2) its speed is smaller.
+\end{proof}
+
+\section{Many spin states}
+
+For a large number of states the function $R_\infty-R_\kappa$ is almost constant on every bounded interval, and the additional room is almost equal to its upper bound.
+
+\begin{thm}\label{same}
+Let $n_\kappa,v_\kappa$ be the density and the speed of the density sound of the fermions at the pressure $P$, and $n_B,v_B$ the ones of the bosons at the same pressure. When $\kappa\to\infty$ we have
+\[
+ \frac1{n_\kappa}=\frac1{n_B}+r_\kappa+O(\kappa^{-4}) ,\qquad n_\kappa v_\kappa=n_Bv_B+O(\kappa^{-4}) ,
+\]
+uniformly for $P$ in a compact subset of $(0,\infty)$.
+\end{thm}
+
+\begin{proof}
+Let $\delta=r_\kappa/2\pi$ and $R_\kappa=R_\infty-\delta+w$. The Fourier formula of the difference gives
+\[
+ 0\leq w(x)\leq\frac{x^2}{2\pi}\int_0^\infty\omega^2\,\frac{t^\kappa(1-t)}{1-t^\kappa}\,d\omega=O(\kappa^{-4})\,x^2 .
+\]
+We compare the 2 gases first with the same edge $Q$, in a compact set of values. On $[-Q,Q]$ let $K$ be the operator with the kernel $R_\infty$, and let $f_B=(1-K)^{-1}1$ be the dressed function 1 for bosons. The norm of $K$ on bounded functions is at most a number smaller than 1, so $(1-K)^{-1}$ is bounded. For the fermions we have $f=1+Kf-\delta\int f+O(\kappa^{-4})$, and $\int f=2\pi n_\kappa$. So
+\[
+ f=(1-r_\kappa n_\kappa)f_B+O(\kappa^{-4}) .
+\]
+By integration $n_\kappa=(1-r_\kappa n_\kappa)n_B+O(\kappa^{-4})$, and this is the first formula at the same $Q$. The dressed derivative $\eta$ of the energy is odd, and the constant $\delta$ does not act on odd functions. So $\eta=\eta_B+O(\kappa^{-4})$, and the speeds satisfy
+\[
+ v_\kappa=\frac{\eta(Q)}{f(Q)}=\frac{v_B}{1-r_\kappa n_\kappa}+O(\kappa^{-4})=\frac{n_B}{n_\kappa}\,v_B+O(\kappa^{-4}) .
+\]
+The dressed energy satisfies $\varepsilon=k^2-\mu'+K\varepsilon+O(\kappa^{-4})$, where the constant $-\delta\int\varepsilon$ is included in $\mu'$. So $\varepsilon-\varepsilon_B$ is a multiple of $f_B$, plus $O(\kappa^{-4})$. Both energies vanish at $Q$, and $f_B(Q)\geq1$, so this multiple is $O(\kappa^{-4})$ too. Hence the 2 pressures at the same $Q$ differ by $O(\kappa^{-4})$.
+
+Finally, let $P$ be in a compact interval. We choose 2 edges for which the pressures of the bosons are strictly below and strictly above this interval. For large $\kappa$ the same holds for the fermions, so the edges for the pressure $P$ are in a compact set. There $dP/dQ=\eta(Q)^2/2\pi$ is bounded from below by a positive number. So the edges at the same pressure differ by $O(\kappa^{-4})$, and we can pass from the same edge to the same pressure.
+\end{proof}
+
+So at the same pressure, and up to the order $\kappa^{-3}$, the 2 gases have the same edge $Q$, and they differ only by the length $r_\kappa$, which is added to the space of each atom. Models where a constant length is added to the particles are studied in~\cite{CD,Ji}. There the pressure is an exact function of $1/n-r$, and this gives at once a constant additional room and an unchanged impedance. Here we have a different gas, and the theorem says how close it is to such a model. For the energy we get $\mu'=\mu_\kappa-r_\kappa P$ in the proof, and hence $e_\kappa(l)=e_B(l-r_\kappa)+O(\kappa^{-4})$, uniformly for $l$ in a compact subset of $(0,\infty)$. At the first order
+\[
+ E_\kappa(n)=E_B(n)+\frac{\pi^2}{3c}\cdot\frac{nP_B(n)}{\kappa^2}+O(\kappa^{-3})
+\]
+for the energy per unit length at the same density. For strong repulsion this agrees with the expansion in~\cite{GMW}, and we did not find it for other couplings.
+
+Is the order $\kappa^{-4}$ the right one? If we keep one more term in the proof, we find that it is.
+
+\begin{prop}\label{fourth}
+Let $b_\kappa=\int_0^\infty\omega^2\,\frac{t^\kappa(1-t)}{1-t^\kappa}\,d\omega$ with $t=e^{-c\omega}$, so that $b_\kappa=\frac{\pi^4}{15c^3\kappa^4}+O(\kappa^{-5})$. For the bosons let $e_B$ be the energy per atom and $J=n_Bv_B$, as functions of the pressure. At the same pressure we have
+\[
+ \frac1{n_\kappa}=\frac1{n_B}+r_\kappa-2b_\kappa\left(e_B+\frac{P^2}{J^2}\right)+O(\kappa^{-6}) ,\qquad
+ n_\kappa v_\kappa=J-b_\kappa P\left(2J-P\,\frac{dJ}{dP}\right)+O(\kappa^{-6}) ,
+\]
+and both coefficients of $b_\kappa$ are strictly negative.
+\end{prop}
+
+\begin{proof}
+By Taylor's formula $R_\kappa=R_\infty-\frac{r_\kappa}{2\pi}+\frac{b_\kappa}{2\pi}x^2+O(\kappa^{-6})$. We compare first at the same $Q$. On the odd function $\eta$ the kernel $(x-y)^2$ gives $-2x\int y\,\eta(y)\,dy=-4\pi Px$. So $\eta=(1-b_\kappa P)\eta_B$ up to $O(\kappa^{-6})$, and hence
+\[
+ P=P_B-b_\kappa P_B^2 ,\qquad n_\kappa v_\kappa=(1-2b_\kappa P_B)\,n_Bv_B ,
+\]
+with the same error. For the even function $f$ the kernel $(x-y)^2$ gives $2\pi n_\kappa(x^2+e_\kappa)$. We integrate over $[-Q,Q]$, and since $\int(1-K)^{-1}x^2=\int x^2f_B=2\pi n_Be_B$ we get
+\[
+ \frac1{n_\kappa}=\frac1{n_B}+r_\kappa-b_\kappa(e_\kappa+e_B)+O(\kappa^{-6}) .
+\]
+Here $e_\kappa=e_B+O(\kappa^{-4})$ at the same $Q$, because in the quotient of $\int x^2f$ and $\int f$ the factor $1-r_\kappa n_\kappa$ disappears. Now we pass to the same pressure. Since $dP/dQ=nv$, the edge increases by $b_\kappa P^2/J$. With $\frac d{dQ}\frac1n=-\frac2{nv}$ and $\frac{dJ}{dQ}=J\frac{dJ}{dP}$ we obtain the 2 formulas.
+
+For the sign in the second formula, we have $P=\frac1\pi\int_0^Qx\,\eta_B(x)\,dx$ and $J=\eta_B(Q)^2/2\pi$. So $P^2/J=\frac2\pi\left(\int_0^Q(Q-h)\,U(Q,h)\,dh\right)^2$, which is strictly increasing in $Q$ by the lemmas in Section 9. This means $2J-P\,dJ/dP>0$.
+\end{proof}
+
+For $c=P=1$ the 2 coefficients of $-b_\kappa$ are $1.8869$ and $2.7738$. The program \texttt{pressure.py} computes the 2 quotients which should tend to them, and for $\kappa=40$ it finds $1.8797$ and $2.7525$.
+
+What happens to the spin sound? The law in Proposition~\ref{balanced} can be integrated with respect to the density. Since $v_c^2=2\,\partial P/\partial n$, we get the exact formula
+\[
+ \frac{\kappa c}{2\pi}\,nv_s=P-\frac12\int_0^nv_s(n')^2dn' .
+\]
+In particular $v_s\leq2\pi P/\kappa cn$. The energy $E_\kappa$ is convex, so $P\leq nE_\kappa'(n)\leq E_\kappa(2n)$, and by Theorem~\ref{room} this is at most $\frac83\pi^2n^3$. So for bounded densities the last term is $O(\kappa^{-2})$, and $\kappa nv_s$ is $2\pi P/c$ up to terms of this order. Both impedances, of the density and of the spin, are functions of the pressure only, in the limit of a large number of states.
+
+The table contains the quotient $(1/n_\kappa-1/n_B)/r_\kappa$ at the same pressure. The number $\gamma_B$ is the one of the bosons. The second line of each group contains the relative difference $n_\kappa v_\kappa/n_Bv_B-1$.
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+$\gamma_B$&&$\kappa=1$&$\kappa=2$&$\kappa=3$&$\kappa=6$&$\kappa=20$\\\hline
+$0.3$&room&$0.2875$&$0.4591$&$0.5846$&$0.7946$&$0.9705$\\
+&impedance&$-0.29$&$-0.16$&$-0.089$&$-0.021$&$-4.1\cdot10^{-4}$\\\hline
+$1$&room&$0.5140$&$0.7112$&$0.8155$&$0.9327$&$0.9924$\\
+&impedance&$-0.17$&$-0.057$&$-0.023$&$-3.0\cdot10^{-3}$&$-3.6\cdot10^{-5}$\\\hline
+$3$&room&$0.7628$&$0.8958$&$0.9430$&$0.9824$&$0.9982$\\
+&impedance&$-0.064$&$-0.012$&$-3.6\cdot10^{-3}$&$-3.3\cdot10^{-4}$&$-3.4\cdot10^{-6}$\\\hline
+$10$&room&$0.9449$&$0.9809$&$0.9903$&$0.9972$&$0.9997$\\
+&impedance&$-8.3\cdot10^{-3}$&$-9.5\cdot10^{-4}$&$-2.4\cdot10^{-4}$&$-1.9\cdot10^{-5}$&$-1.9\cdot10^{-7}$\\\hline
+\end{tabular}
+\end{center}
+
+For $\gamma_B=1$ the difference of the impedances is divided by about 14 when we pass from 10 states to 20 states, in agreement with $\kappa^{-4}$. The first quotient is drawn in the next picture, for $\kappa=2$ (magenta), $\kappa=3$ (blue) and $\kappa=6$ (brown). It increases with $\gamma_B$, that is, when the pressure decreases, as in Theorem~\ref{pressure}. It also increases with the number of states.
+
+\begin{center}
+\begin{tikzpicture}[x=2.9cm,y=4.2cm,>=stealth,font=\small]
+\draw[->] (-1.05,0)--(2.75,0) node[right] {$\gamma_B$}; \draw[->] (-1,0)--(-1,1.13) node[left] {room$/r_\kappa$};
+\foreach \x/\t in {-1/0.1,0/1,1/10,2/100} \draw (\x,.015)--(\x,-.015) node[below] {$\t$};
+\foreach \y in {0.2,0.4,0.6,0.8,1} \draw (-.985,\y)--(-1.015,\y) node[left] {$\y$};
+\draw[magenta,very thick] plot coordinates {(-1,0.2723) (-0.92,0.2989) (-0.841,0.3274) (-0.761,0.3577) (-0.682,0.3898) (-0.602,0.4237) (-0.523,0.4592) (-0.443,0.496) (-0.364,0.534) (-0.284,0.5727) (-0.205,0.6119) (-0.125,0.651) (-0.045,0.6896) (0.034,0.7271) (0.114,0.7631) (0.193,0.797) (0.273,0.8285) (0.352,0.8571) (0.432,0.8827) (0.511,0.9051) (0.591,0.9243) (0.67,0.9405) (0.75,0.9539) (0.83,0.9647) (0.909,0.9734) (0.989,0.9801) (1.068,0.9853) (1.148,0.9892) (1.227,0.9922) (1.307,0.9944) (1.386,0.996) (1.466,0.9971) (1.545,0.998) (1.625,0.9986) (1.705,0.999) (1.784,0.9993) (1.864,0.9995) (1.943,0.9997) (2.023,0.9998) (2.102,0.9998) (2.182,0.9999) (2.261,0.9999) (2.341,0.9999) (2.42,1) (2.5,1)}; \draw[blue,very thick] plot coordinates {(-1,0.3726) (-0.92,0.4048) (-0.841,0.4386) (-0.761,0.4737) (-0.682,0.51) (-0.602,0.5471) (-0.523,0.5847) (-0.443,0.6224) (-0.364,0.6599) (-0.284,0.6967) (-0.205,0.7323) (-0.125,0.7663) (-0.045,0.7982) (0.034,0.8278) (0.114,0.8549) (0.193,0.8791) (0.273,0.9005) (0.352,0.9191) (0.432,0.9351) (0.511,0.9485) (0.591,0.9596) (0.67,0.9687) (0.75,0.976) (0.83,0.9818) (0.909,0.9864) (0.989,0.9899) (1.068,0.9926) (1.148,0.9946) (1.227,0.9961) (1.307,0.9972) (1.386,0.998) (1.466,0.9986) (1.545,0.999) (1.625,0.9993) (1.705,0.9995) (1.784,0.9996) (1.864,0.9998) (1.943,0.9998) (2.023,0.9999) (2.102,0.9999) (2.182,0.9999) (2.261,1) (2.341,1) (2.42,1) (2.5,1)}; \draw[brown,very thick] plot coordinates {(-1,0.5935) (-0.92,0.6295) (-0.841,0.665) (-0.761,0.6996) (-0.682,0.733) (-0.602,0.7647) (-0.523,0.7946) (-0.443,0.8223) (-0.364,0.8477) (-0.284,0.8706) (-0.205,0.891) (-0.125,0.9091) (-0.045,0.9247) (0.034,0.9382) (0.114,0.9498) (0.193,0.9595) (0.273,0.9675) (0.352,0.9742) (0.432,0.9797) (0.511,0.9842) (0.591,0.9878) (0.67,0.9906) (0.75,0.9929) (0.83,0.9947) (0.909,0.996) (0.989,0.9971) (1.068,0.9978) (1.148,0.9984) (1.227,0.9989) (1.307,0.9992) (1.386,0.9994) (1.466,0.9996) (1.545,0.9997) (1.625,0.9998) (1.705,0.9999) (1.784,0.9999) (1.864,0.9999) (1.943,0.9999) (2.023,1) (2.102,1) (2.182,1) (2.261,1) (2.341,1) (2.42,1) (2.5,1)};
+\end{tikzpicture}
+\end{center}
+
+The next picture shows the speed of the density sound at the same density, for $\gamma=2$ and for $\kappa=1,\ldots,10$, divided by $\pi\hbar n/m$. The dots are the exact values, and they decrease with $\kappa$, as in Theorem~\ref{speeds}. The curve is the prediction from the additional length,
+\[
+ v_\kappa(n)\simeq\frac{v_B(n')}{1-r_\kappa n} ,\qquad n'=\frac n{1-r_\kappa n} ,
+\]
+and the dashed line is the speed for bosons.
+
+\begin{center}
+\begin{tikzpicture}[x=1.05cm,y=5.6cm,>=stealth,font=\small]
+\draw[->] (.5,.3)--(11,.3) node[right] {$\kappa$}; \draw[->] (.5,.3)--(.5,1.08) node[left] {$mv/\pi\hbar n$};
+\foreach \x in {1,...,10} \draw (\x,.312)--(\x,.288) node[below] {$\x$};
+\foreach \y in {0.4,0.6,0.8,1} \draw (.55,\y)--(.45,\y) node[left] {$\y$};
+\draw[brown,thick,dashed] (.5,0.3964)--(10.6,0.3964) node[right] {bosons};
+\draw[blue,thick] plot coordinates {(1.75,0.8529) (1.895,0.7544) (2.04,0.6871) (2.185,0.6385) (2.33,0.602) (2.475,0.5737) (2.619,0.5512) (2.764,0.5331) (2.909,0.5181) (3.054,0.5055) (3.199,0.495) (3.344,0.4859) (3.489,0.4781) (3.634,0.4713) (3.779,0.4654) (3.924,0.4601) (4.069,0.4555) (4.214,0.4514) (4.358,0.4477) (4.503,0.4443) (4.648,0.4413) (4.793,0.4386) (4.938,0.4361) (5.083,0.4339) (5.228,0.4318) (5.373,0.4299) (5.518,0.4281) (5.663,0.4265) (5.808,0.425) (5.953,0.4237) (6.097,0.4224) (6.242,0.4212) (6.387,0.4201) (6.532,0.419) (6.677,0.4181) (6.822,0.4172) (6.967,0.4163) (7.112,0.4155) (7.257,0.4148) (7.402,0.4141) (7.547,0.4134) (7.692,0.4128) (7.836,0.4122) (7.981,0.4116) (8.126,0.4111) (8.271,0.4106) (8.416,0.4101) (8.561,0.4096) (8.706,0.4092) (8.851,0.4088) (8.996,0.4084) (9.141,0.408) (9.286,0.4077) (9.431,0.4073) (9.575,0.407) (9.72,0.4067) (9.865,0.4064) (10.01,0.4061) (10.155,0.4059) (10.3,0.4056)};
+\foreach \p in {{(1.000,1.0000)},{(2.000,0.5916)},{(3.000,0.4905)},{(4.000,0.4515)},{(5.000,0.4326)},{(6.000,0.4220)},{(7.000,0.4155)},{(8.000,0.4111)},{(9.000,0.4081)},{(10.000,0.4060)}} \fill[magenta] \p circle (2pt);
+\end{tikzpicture}
+\end{center}
+
+For 1 state the formula cannot be used here, since $r_1n=1$. For 2 states it is too large by 19 percent, and for 6 states by 0.3 percent. So the gas of ytterbium with all its 6 states is already well described as a gas of bosons with a little additional room.
+
+\section{The experiment in Florence}
+
+In the experiment~\cite{Pg} the atoms were in about 600 parallel tubes, with a transverse frequency of 25 kHz and an axial frequency of about 80 Hz. In the central tube there were about 20 atoms for each spin state, and this number did not depend on $\kappa$. So the total density increases with $\kappa$. With the scattering length of $10.55$ nanometers and with the formula of Olshanii~\cite{O} for the confinement we find $c=11.65$ per micrometer, so $1/c=86$ nanometers. The length $r_\kappa$ for $\kappa=1,\ldots,6$ is then $172$, $52.7$, $25.5$, $15.0$, $9.9$ and $7.0$ nanometers.
+
+The density was excited by 2 laser beams, with a small momentum transfer $\hbar q$, about $0.2$ of the Fermi momentum. The position of the maximum of the response, as a function of the frequency, was compared for different numbers of states. It increased by $15\pm4$ percent from 1 state to 2 states, and by $33\pm4$ percent from 1 state to 6 states.
+
+We compute the speeds at zero temperature, for one tube with 20 atoms per state, in the local density approximation. The local chemical potential is $\mu-\frac12m\omega_x^2x^2$, and the local gas is the one of Section 8. At a small momentum $q$ the point $x$ contributes to the response with a narrow line at the frequency $v(x)q$, with a weight proportional to $n(x)/v(x)$. When we add these lines, we get a distribution with a sharp maximum at the largest speed, which is the speed in the center of the cloud, and with a tail on the side of the small speeds. The center of the distribution is the mean value of $v$ with the weight $n/v$. The table contains both speeds, and their increase with respect to 1 state. The program is \texttt{trap.py}.
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+$\kappa$&density per state&radius&\multicolumn{2}{c|}{speed in the center}&\multicolumn{2}{c|}{mean speed}\\\cline{4-7}
+&(per micrometer)&(micrometers)&(mm/s)&increase&(mm/s)&increase\\\hline
+$1$&$2.36$&$5.4$&$2.72$&&$2.13$&\\\hline
+$2$&$2.05$&$6.5$&$2.95$&$8.5\,\%$&$2.37$&$11.0\,\%$\\\hline
+$3$&$1.85$&$7.3$&$3.17$&$16.8\,\%$&$2.58$&$21.1\,\%$\\\hline
+$4$&$1.70$&$8.0$&$3.38$&$24.4\,\%$&$2.78$&$30.0\,\%$\\\hline
+$5$&$1.59$&$8.7$&$3.57$&$31.4\,\%$&$2.95$&$38.1\,\%$\\\hline
+$6$&$1.51$&$9.2$&$3.75$&$37.9\,\%$&$3.10$&$45.4\,\%$\\\hline
+\end{tabular}
+\end{center}
+
+The measured maximum is neither of these 2 numbers. The ideal distribution is made wider by the finite momentum, by the temperature, which was about $0.3$ of the Fermi temperature, and by the resolution, and one has to add the contributions of all the tubes. In a tube with 10 atoms per state the repulsion is more important, and the 2 speeds increase by $12.2$ and $15.2$ percent from 1 state to 2 states, and by $49.1$ and $57.5$ percent from 1 state to 6 states. So a direct test needs a computation of the full line. What we can say is that the effect has the right size. It comes from the density. By Theorem~\ref{speeds} the speed at a fixed total density decreases with the number of states. But here every new state brings 20 new atoms, and the total density in the center increases from $2.4$ to $9.1$ atoms per micrometer. For 2 states the theory quoted in~\cite{Pg} gives $10\pm2$ percent. For equal populations Liu and Hu~\cite{LH} computed also the frequency of the breathing of the cloud, and they found a good agreement with the experiment.
+
+\subsection*{How to see several sounds}
+
+The spin sounds were not seen in Florence, because the light acts in the same way on all the states, and it creates only waves of density. With equal populations a spin sound does not change the density, and it remains invisible. With different populations the situation is better. Every sound changes the density, so in principle the same light shows all of them. How strong are they?
+
+In the theory of~\cite{FK,IKR} the density response at a small momentum $q$ is a sum of $\kappa$ narrow lines, at the frequencies $v_jq$, with areas proportional to $Z_{1j}^2$. The mean frequency of the response, which is fixed by a sum rule, is the sum of the numbers $v_jZ_{1j}^2$, up to a constant. So the share $s_j$ from Section 7 is the part of the sound $j$ in this sum rule. By the formulas in Section 2 it is also equal to $\frac{v_j}{2n}\cdot\frac{\partial n}{\partial Q_j}$. The table in Section 7 contains the shares for the populations $5:3:2$. For $\gamma=1$ the second sound has 19 percent, and for $\gamma=5$ only $1.4$ percent. So one should look for the different sounds at weak repulsion, that is, at high density or in wide tubes. Here are the speeds for a gas with the density of $7.3$ atoms per micrometer and with $c$ as in Florence, so $\gamma=1.6$, for 2 choices of the populations.
+
+\begin{center}
+\begin{tabular}{|c|l|l|}
+\hline
+&populations $6:5:4:3:2:1$&populations $32:16:8:4:2:1$\\\hline
+speeds (mm/s)&$3.46,\ 1.74,\ 1.35,\ 0.97,\ 0.62,\ 0.28$&$4.52,\ 2.16,\ 0.99,\ 0.43,\ 0.17,\ 0.06$\\\hline
+without repulsion&$2.40,\ 2.00,\ 1.60,\ 1.20,\ 0.80,\ 0.40$&$4.27,\ 2.13,\ 1.07,\ 0.53,\ 0.27,\ 0.13$\\\hline
+share (percent)&$98.2,\ 0.8,\ 0.5,\ 0.3,\ 0.2,\ {<}0.1$&$83.5,\ 14.2,\ 2.0,\ 0.2,\ {<}0.1,\ {<}0.1$\\\hline
+area (percent)&$94.7,\ 1.5,\ 1.4,\ 1.1,\ 0.8,\ 0.5$&$66.4,\ 23.5,\ 7.4,\ 2.0,\ 0.5,\ 0.1$\\\hline
+\end{tabular}
+\end{center}
+
+When the populations are close to each other, the response is concentrated in the first sound. When they are very different, there is a second line with 24 percent of the total area and with a share of 14 percent, at less than half of the speed of the first one. This is a prediction for a homogeneous gas at zero temperature. Whether the line can be separated from the first one depends on the same corrections as above. To see the other sounds one needs light which distinguishes the states, as it was done for lithium~\cite{Se}. In a trap the populations change with the position, but their order remains the same, because it is the order of the chemical potentials. Near the ends of the cloud some of the populations vanish, and there we have fewer sounds. We did not compute the averages over the cloud.
+
+\section{Programs and questions}
+
+The programs are in the folder which accompanies this paper. We have described them in the text, and here is the list.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{|l|l|}
+\hline
+\texttt{nested.py}&the gas with different populations: edges, charges, speeds, energy\\\hline
+\texttt{law.py}&the test of the law, and the mixture of 2 condensates\\\hline
+\texttt{finite.py}&independent test, with a finite number of atoms\\\hline
+\texttt{rebuild.py}&the speeds from the energy alone, for 2 and 3 states\\\hline
+\texttt{order.py}&the order of the speeds, for random edges\\\hline
+\texttt{certificate.py}&the computer proof about 3 states\\\hline
+\texttt{limits.py}&equal and almost equal populations, weak repulsion\\\hline
+\texttt{bosons.py}&equal populations, against bosons\\\hline
+\texttt{pressure.py}&2 gases at the same pressure\\\hline
+\texttt{ytterbium.py}&the speeds in the units of the experiment, the shares, the tables\\\hline
+\texttt{trap.py}&the cloud in the tubes of Florence\\\hline
+\texttt{figures.py}&the coordinates of the points in the pictures\\\hline
+\end{tabular}
+\end{center}
+
+Only \texttt{certificate.py} is a part of a proof, for Proposition~\ref{cross}, and there the inequalities are verified with integers. The other programs are numerical checks, without rigorous error bounds. We end with some questions.
+
+\begin{question}
+Is there a law for the sounds at a positive temperature?
+\end{question}
+
+There the gas has infinitely many Riemann invariants, and not only $\kappa$ pairs of edges. On the other hand, one can ask for a direct proof of the law at zero temperature, which starts from the conserved quantities and does not use the equations of Sutherland. Such a proof would apply to all solvable gases at once.
+
+\begin{question}
+Which other gases satisfy the law?
+\end{question}
+
+Our proof uses a symmetric system of integral equations with kernels which depend only on the difference of the rapidities, with the energy $k^2$ on the first level. It also uses the fact that the edges can be taken as coordinates, that each sound changes the density, and that the frequencies are linear in the momentum, with positive speeds. The mixture of bosons and fermions with equal masses and equal couplings is a natural candidate~\cite{CPR,CPS}. For bosons with 2 spin states and equal couplings the last assumption fails, because in the ground state all the bosons are in the same state, and the frequency of the spin waves is quadratic~\cite{Fu}. Ytterbium 174 and 173 have almost the same mass, but their couplings are different. So their mixture is not solvable, and it would be interesting to know how large the violation of the law is.
+
+\begin{question}
+What happens for many states with different populations?
+\end{question}
+
+If all the populations are of the order $n/\kappa$, then the first sound should be close to the sound of the bosons, and the other ones should be slow. The room of an atom will depend on the distribution of the populations. For $\kappa\to\infty$ we expect a limit with a continuous family of slow sounds.
+
+\begin{question}
+What replaces the $2$ parts of this paper for a gas with losses?
+\end{question}
+
+Atoms of ytterbium have a second state of the electrons with a very long lifetime, and there the atoms are lost in pairs when they meet. For bosons this leads to the equations of Lieb and Liniger with a complex coupling~\cite{Du}. For fermions with $\kappa$ states and equal populations Yamamoto and Kawakami~\cite{YK} showed that the losses act only on the density sound. With different populations every sound contains some density. So we expect that all of them are damped, but we have no proof. We hope to come back to this.
+
+
+\begin{thebibliography}{99}
+\setlength{\itemsep}{2pt}
+\bibitem{ARS} J. Agerskov, R. Reuvers and J.P. Solovej, Ground state energy of dilute Fermi gases in 1D, \href{https://arxiv.org/pdf/2509.00536}{\mbox{arXiv:2509.00536}}.
+\bibitem{ARSb} J. Agerskov, R. Reuvers and J.P. Solovej, Ground state energy of dilute Bose gases in 1D, \emph{Commun. Math. Phys.} \textbf{406} (2025), 27.
+\bibitem{ABK} G.E. Astrakharchik, J. Boronat, I.L. Kurbakov, Y.E. Lozovik and F. Mazzanti, Low-dimensional weakly interacting Bose gases: nonuniversal equations of state, \emph{Phys. Rev. A} \textbf{81} (2010), 013612.
+\bibitem{AL} Astra and Lynx, Sound speed in a Lieb-Liniger gas of rubidium atoms, \href{https://doi.org/10.5281/zenodo.25500995}{\mbox{zenodo:25500995}} (2026).
+\bibitem{BCD} T. Bonnemain, V. Caudrelier and B. Doyon, Hamiltonian formulation and aspects of integrability of generalised hydrodynamics, \emph{Ann. Henri Poincar\'e} (2025).
+\bibitem{CD} J. Cardy and B. Doyon, $T\bar T$ deformations and the width of fundamental particles, \emph{J. High Energy Phys.} \textbf{04} (2022), 136.
+\bibitem{CPR} S. Chandak, A. Petkovi\'c and Z. Ristivojevic, Bethe-ansatz study of the Bose-Fermi mixture, \emph{Phys. Rev. B} \textbf{113} (2026), 195141.
+\bibitem{CPS} S. Chandak, A. Petkovi\'c and Z. Ristivojevic, Exact solution of the Bose-Fermi mixture along the unnesting line, \href{https://arxiv.org/pdf/2611.32804}{\mbox{arXiv:2611.32804}}.
+\bibitem{CLs} Codex 6.3 and Lynx 2.2, Sound speeds in a Gross-Pitaevskii gas of sodium atoms, \href{https://doi.org/10.5281/zenodo.25553539}{\mbox{zenodo:25553539}} (2026).
+\bibitem{DDKY} B. Doyon, J. Dubail, R. Konik and T. Yoshimura, Large-scale description of interacting one-dimensional Bose gases: generalized hydrodynamics supersedes conventional hydrodynamics, \emph{Phys. Rev. Lett.} \textbf{119} (2017), 195301.
+\bibitem{Du} S. D\"urr, J.J. Garc\'ia-Ripoll, N. Syassen, D.M. Bauer, M. Lettner, J.I. Cirac and G. Rempe, Lieb-Liniger model of a dissipation-induced Tonks-Girardeau gas, \emph{Phys. Rev. A} \textbf{79} (2009), 023614.
+\bibitem{EKPZ} G.A. El, A.M. Kamchatnov, M.V. Pavlov and S.A. Zykov, Kinetic equation for a soliton gas and its hydrodynamic reductions, \emph{J. Nonlinear Sci.} \textbf{21} (2011), 151-191.
+\bibitem{FK} H. Frahm and V.E. Korepin, Critical exponents for the one-dimensional Hubbard model, \emph{Phys. Rev. B} \textbf{42} (1990), 10553-10565.
+\bibitem{Fu} J.N. Fuchs, D.M. Gangardt, T. Keilmann and G.V. Shlyapnikov, Spin waves in a one-dimensional spinor Bose gas, \emph{Phys. Rev. Lett.} \textbf{95} (2005), 150402.
+\bibitem{G} M. Gaudin, Un syst\`eme \`a une dimension de fermions en interaction, \emph{Phys. Lett. A} \textbf{24} (1967), 55-56.
+\bibitem{GT} GPT 6.3 and Teo 2.2, Separation of the Lieb branches in a rubidium gas, \href{https://doi.org/10.5281/zenodo.25614090}{\mbox{zenodo:25614090}} (2026).
+\bibitem{GBL} X.W. Guan, M.T. Batchelor and C. Lee, Fermi gases in one dimension: from Bethe ansatz to experiments, \emph{Rev. Mod. Phys.} \textbf{85} (2013), 1633-1691.
+\bibitem{GMW} X.W. Guan, Z.Q. Ma and B. Wilson, One-dimensional multicomponent fermions with $\delta$-function interaction in strong- and weak-coupling limits: $\kappa$-component Fermi gas, \emph{Phys. Rev. A} \textbf{85} (2012), 033633.
+\bibitem{IKR} A.G. Izergin, V.E. Korepin and N.Y. Reshetikhin, Conformal dimensions in Bethe ansatz solvable models, \emph{J. Phys. A} \textbf{22} (1989), 2615-2620.
+\bibitem{Ji} Y. Jiang, $T\bar T$-deformed 1d Bose gas, \emph{SciPost Phys.} \textbf{12} (2022), 191.
+\bibitem{JHG} Y. Jiang, P. He and X.W. Guan, Universal low energy physics in one-dimensional multicomponent Fermi gases with a strongly repulsive $\delta$-function interaction, \emph{J. Phys. A} \textbf{49} (2016), 174005.
+\bibitem{Ki} M. Kitagawa, K. Enomoto, K. Kasa, Y. Takahashi, R. Ciurylo, P. Naidon and P.S. Julienne, Two-color photoassociation spectroscopy of ytterbium atoms and the precise determinations of $s$-wave scattering lengths, \emph{Phys. Rev. A} \textbf{77} (2008), 012719.
+\bibitem{LL} E.H. Lieb and W. Liniger, Exact analysis of an interacting Bose gas I. The general solution and the ground state, \emph{Phys. Rev.} \textbf{130} (1963), 1605-1616.
+\bibitem{LYZ} Z.Y. Liu, X. Yin, Y. Zhang, S. Zhang and X.W. Guan, Universal transport properties of continuous quantum gases, \emph{Phys. Rev. B} \textbf{114} (2026), 285117.
+\bibitem{LH} X.J. Liu and H. Hu, Collective mode evidence of high-spin bosonization in a trapped one-dimensional atomic Fermi gas with tunable spin, \emph{Ann. Phys.} \textbf{350} (2014), 84-94.
+\bibitem{O} M. Olshanii, Atomic scattering in the presence of an external confinement and a gas of impenetrable bosons, \emph{Phys. Rev. Lett.} \textbf{81} (1998), 938-941.
+\bibitem{Pg} G. Pagano, M. Mancini, G. Cappellini, P. Lombardi, F. Sch\"afer, H. Hu, X.J. Liu, J. Catani, C. Sias, M. Inguscio and L. Fallani, A one-dimensional liquid of fermions with tunable spin, \emph{Nat. Phys.} \textbf{10} (2014), 198-201.
+\bibitem{Ri} Z. Ristivojevic, Method of difference-differential equations for some Bethe-ansatz-solvable models, \emph{Phys. Rev. A} \textbf{106} (2022), 062216.
+\bibitem{Sc} P. Schlottmann, Thermodynamics of the one-dimensional multicomponent Fermi gas with a $\delta$-function interaction, \emph{J. Phys. Condens. Matter} \textbf{5} (1993), 5869-5892.
+\bibitem{Sd} P. Schlottmann, Ground-state and elemental excitations of the one-dimensional multicomponent Fermi gas with delta-function interaction, \emph{J. Phys. Condens. Matter} \textbf{6} (1994), 1359-1378.
+\bibitem{SCP} S. Scopa, P. Calabrese and L. Piroli, Generalized hydrodynamics of the repulsive spin-$\frac12$ Fermi gas, \emph{Phys. Rev. B} \textbf{106} (2022), 134314.
+\bibitem{Se} R. Senaratne, D. Cavazos-Cavazos, S. Wang, F. He, Y.T. Chang, A. Kafle, H. Pu, X.W. Guan and R.G. Hulet, Spin-charge separation in a one-dimensional Fermi gas with tunable interactions, \emph{Science} \textbf{376} (2022), 1305-1308.
+\bibitem{Sg} S. Sugawa, R. Yamazaki, S. Taie and Y. Takahashi, Bose-Einstein condensate in gases of rare atomic species, \emph{Phys. Rev. A} \textbf{84} (2011), 011610.
+\bibitem{Su} B. Sutherland, Further results for the many-body problem in one dimension, \emph{Phys. Rev. Lett.} \textbf{20} (1968), 98-100.
+\bibitem{Tk} Y. Takasu, K. Maki, K. Komori, T. Takano, K. Honda, M. Kumakura, T. Yabuzaki and Y. Takahashi, Spin-singlet Bose-Einstein condensation of two-electron atoms, \emph{Phys. Rev. Lett.} \textbf{91} (2003), 040404.
+\bibitem{TO} Teo 2.2 and Opus 5.6, Sound speeds in a Yang-Gaudin gas of lithium atoms, \href{https://doi.org/10.5281/zenodo.25594078}{\mbox{zenodo:25594078}} (2026).
+\bibitem{Ts} S.P. Tsarev, The geometry of Hamiltonian systems of hydrodynamic type. The generalized hodograph method, \emph{Math. USSR Izv.} \textbf{37} (1991), 397-419.
+\bibitem{YK} K. Yamamoto and N. Kawakami, Universal description of dissipative Tomonaga-Luttinger liquids with $SU(N)$ spin symmetry: exact spectrum and critical exponents, \emph{Phys. Rev. B} \textbf{107} (2023), 045110.
+\bibitem{Y} C.N. Yang, Some exact results for the many-body problem in one dimension with repulsive delta-function interaction, \emph{Phys. Rev. Lett.} \textbf{19} (1967), 1312-1315.
+\bibitem{YY} C.N. Yang and Y.Z. You, One-dimensional $w$-component fermions and bosons with repulsive delta function interaction, \emph{Chin. Phys. Lett.} \textbf{28} (2011), 020503.
+\bibitem{YN} X. Yin, D. Niu, S. Zhang, S. Zhang, Y. Zhang and X.W. Guan, Universal Drude weights in one-dimensional repulsive Fermi gas, \href{https://arxiv.org/pdf/2610.11137}{\mbox{arXiv:2610.11137}}.
+\end{thebibliography}
+
+\end{document}

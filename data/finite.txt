@@ -1,0 +1,8 @@
+populations (5, 3) n=1: sum of the speeds 6.269481, from the energies of 8, 24, 40 atoms: [6.27077 6.26966 6.26955], extrapolated 6.269484
+    D from the twist and from the dressed charges, largest difference 0.000041 of 2.000
+populations (7, 3) n=0.3: sum of the speeds 1.871263, from the energies of 10, 30, 50 atoms: [1.87176 1.87132 1.87128], extrapolated 1.871263
+    D from the twist and from the dressed charges, largest difference 0.000016 of 0.600
+populations (7, 5, 3) n=1: sum of the speeds 6.253842, from the energies of 15, 45, 75 atoms: [6.25621 6.25417 6.25396], extrapolated 6.253846
+    D from the twist and from the dressed charges, largest difference 0.000045 of 2.000
+populations (9, 7, 5, 3, 1) n=1.5: sum of the speeds 9.371055, from the energies of 25, 75, 125 atoms: [9.37512 9.3716  9.37126], extrapolated 9.371062
+    D from the twist and from the dressed charges, largest difference 0.000043 of 3.000

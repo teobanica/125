@@ -1,0 +1,16 @@
+(0.6, 0.4) speeds from D and the Hessian - from the edges: 1.6646017897414822e-10
+   step 0.04: curl of the forms, relative to the derivatives 1.9e-03, control with v^2 instead of v 2.2e-01
+   step 0.02: curl of the forms, relative to the derivatives 1.1e-04, control with v^2 instead of v 2.1e-01
+(0.35, 0.05) speeds from D and the Hessian - from the edges: 1.7430501486614958e-13
+   step 0.04: curl of the forms, relative to the derivatives 1.3e-07, control with v^2 instead of v 6.9e-02
+   step 0.02: curl of the forms, relative to the derivatives 1.0e-07, control with v^2 instead of v 6.9e-02
+(2.0, 0.7) speeds from D and the Hessian - from the edges: 1.1732836924238654e-12
+   step 0.04: curl of the forms, relative to the derivatives 7.4e-06, control with v^2 instead of v 2.4e-02
+   step 0.02: curl of the forms, relative to the derivatives 4.7e-07, control with v^2 instead of v 2.4e-02
+(0.5, 0.3, 0.2) speeds from D and the Hessian - from the edges: 1.219122580664589e-10
+   step 0.04: curl of the forms, relative to the derivatives 1.8e-03, control with v^2 instead of v 1.6e-01
+   step 0.02: curl of the forms, relative to the derivatives 9.8e-05, control with v^2 instead of v 1.6e-01
+(0.3, 0.25, 0.2, 0.1) speeds from D and the Hessian - from the edges: 8.925993277841826e-11
+   step 0.04: curl of the forms, relative to the derivatives 1.4e-03, control with v^2 instead of v 7.3e-02
+   step 0.02: curl of the forms, relative to the derivatives 8.1e-05, control with v^2 instead of v 7.4e-02
+mixture of 2 condensates at (1,0.7): mixed derivatives of the 2 forms [ -0.44480512 -11.12189139] [-0.40073452 -9.27381713] relative differences [0.09907844 0.16616546]

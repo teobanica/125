@@ -1,0 +1,41 @@
+c=11.650 per micrometer, 1/c=85.8 nm, hbar/m=0.3672
+length r_K in nm: {1: 171.67, 2: 52.68, 3: 25.47, 4: 15.01, 5: 9.89, 6: 7.01}
+density per spin state 1.214 per micrometer, Fermi speed 1.400 mm/s
+K=1 gamma=9.60 v_c=1.400 mm/s, v_c/v_F=1.0000, bosons with the same density 0.988, with the room 1.471; ratio to K=1: 1.000
+K=2 gamma=4.80 v_c=1.926 mm/s, v_c/v_F=1.3756, bosons with the same density 1.577, with the room 1.970; ratio to K=1: 1.376
+K=3 gamma=3.20 v_c=2.332 mm/s, v_c/v_F=1.6660, bosons with the same density 2.024, with the room 2.364; ratio to K=1: 1.666
+K=4 gamma=2.40 v_c=2.678 mm/s, v_c/v_F=1.9131, bosons with the same density 2.398, with the room 2.702; ratio to K=1: 1.913
+K=5 gamma=1.92 v_c=2.986 mm/s, v_c/v_F=2.1326, bosons with the same density 2.727, with the room 3.005; ratio to K=1: 2.133
+K=6 gamma=1.60 v_c=3.265 mm/s, v_c/v_F=2.3323, bosons with the same density 3.023, with the room 3.281; ratio to K=1: 2.332
+populations per micrometer [2.08  1.734 1.387 1.04  0.693 0.347]
+   speeds (mm/s) [3.461 1.739 1.346 0.973 0.618 0.284]  without interaction [2.4 2.  1.6 1.2 0.8 0.4]
+   share of the energy (percent) [9.8167e+01 7.5800e-01 5.4500e-01 3.2700e-01 1.5700e-01 4.7000e-02] sum 1.0
+   share of the area (percent) [94.68  1.45  1.35  1.12  0.85  0.55]
+   edges [1.12 1.68 1.65 1.48 1.17 0.69]
+populations per micrometer [3.698 1.849 0.925 0.462 0.231 0.116]
+   speeds (mm/s) [4.524 2.163 0.988 0.425 0.173 0.064]  without interaction [4.267 2.133 1.067 0.533 0.267 0.133]
+   share of the energy (percent) [8.3530e+01 1.4157e+01 2.0460e+00 2.4000e-01 2.4000e-02 2.0000e-03] sum 1.0
+   share of the area (percent) [66.37 23.53  7.45  2.03  0.51  0.11]
+   edges [1.27 0.96 0.8  0.7  0.62 0.49]
+populations per micrometer [1.369 1.307 1.245 1.182 1.12  1.058]
+   speeds (mm/s) [3.272 1.189 1.121 1.055 0.989 0.922]  without interaction [1.58  1.508 1.436 1.364 1.292 1.221]
+   share of the energy (percent) [9.9935e+01 1.4000e-02 1.5000e-02 1.4000e-02 1.2000e-02 9.0000e-03] sum 1.0
+   share of the area (percent) [9.98e+01 4.00e-02 4.00e-02 4.00e-02 4.00e-02 3.00e-02]
+   edges [1.09 2.97 3.12 3.14 3.04 2.8 ]
+3 populations 5:3:2
+ gamma=0.2 v/2pi n [0.5005 0.3002 0.1988] shares [0.5584 0.3009 0.1406]
+[[ 0.944  0.037  0.019]
+ [-0.067  0.992  0.076]
+ [-0.05  -0.134  1.184]]
+ gamma=1 v/2pi n [0.5149 0.2983 0.1821] shares [0.7689 0.1939 0.0372]
+[[ 0.769  0.148  0.083]
+ [-0.416  1.121  0.295]
+ [-0.275 -0.842  2.117]]
+ gamma=5 v/2pi n [0.6597 0.2254 0.1158] shares [0.9848 0.0136 0.0016]
+[[ 0.552  0.273  0.175]
+ [-3.014  2.873  1.141]
+ [-1.6   -5.105  7.705]]
+ gamma=50 v/2pi n [0.9405 0.0456 0.0223] shares [1. 0. 0.]
+[[  0.501   0.299   0.199]
+ [-34.676  25.332  10.344]
+ [-18.257 -53.978  73.235]]

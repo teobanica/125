@@ -1,0 +1,14 @@
+20 atoms per state
+K=1: density per state in the center 2.36 per micrometer, radius 5.4 micrometers, 1/mean n = gamma 5.83, speed in the center 2.72 mm/s, increase 0.0 percent, mean speed 2.13, increase 0.0 percent
+K=2: density per state in the center 2.05 per micrometer, radius 6.5 micrometers, 1/mean n = gamma 3.42, speed in the center 2.95 mm/s, increase 8.5 percent, mean speed 2.37, increase 11.0 percent
+K=3: density per state in the center 1.85 per micrometer, radius 7.3 micrometers, 1/mean n = gamma 2.55, speed in the center 3.17 mm/s, increase 16.8 percent, mean speed 2.58, increase 21.1 percent
+K=4: density per state in the center 1.70 per micrometer, radius 8.0 micrometers, 1/mean n = gamma 2.08, speed in the center 3.38 mm/s, increase 24.4 percent, mean speed 2.78, increase 30.0 percent
+K=5: density per state in the center 1.59 per micrometer, radius 8.7 micrometers, 1/mean n = gamma 1.79, speed in the center 3.57 mm/s, increase 31.4 percent, mean speed 2.95, increase 38.1 percent
+K=6: density per state in the center 1.51 per micrometer, radius 9.2 micrometers, 1/mean n = gamma 1.58, speed in the center 3.75 mm/s, increase 37.9 percent, mean speed 3.10, increase 45.4 percent
+10 atoms per state
+K=1: density per state in the center 1.67 per micrometer, radius 3.8 micrometers, 1/mean n = gamma 8.24, speed in the center 1.92 mm/s, increase 0.0 percent, mean speed 1.51, increase 0.0 percent
+K=2: density per state in the center 1.40 per micrometer, radius 4.7 micrometers, 1/mean n = gamma 5.01, speed in the center 2.15 mm/s, increase 12.2 percent, mean speed 1.74, increase 15.2 percent
+K=3: density per state in the center 1.24 per micrometer, radius 5.4 micrometers, 1/mean n = gamma 3.80, speed in the center 2.36 mm/s, increase 23.1 percent, mean speed 1.93, increase 28.0 percent
+K=4: density per state in the center 1.13 per micrometer, radius 6.0 micrometers, 1/mean n = gamma 3.14, speed in the center 2.55 mm/s, increase 32.7 percent, mean speed 2.10, increase 39.0 percent
+K=5: density per state in the center 1.05 per micrometer, radius 6.5 micrometers, 1/mean n = gamma 2.71, speed in the center 2.72 mm/s, increase 41.3 percent, mean speed 2.24, increase 48.7 percent
+K=6: density per state in the center 0.99 per micrometer, radius 7.0 micrometers, 1/mean n = gamma 2.40, speed in the center 2.87 mm/s, increase 49.1 percent, mean speed 2.38, increase 57.5 percent
